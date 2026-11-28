@@ -1,0 +1,181 @@
+# main_extract.tbl
+# Tabla de decodificación de glifos (byte bajo de celda -> carácter)
+# Formato B ("tilemap posicionado"). El byte alto de la celda es el atributo de
+# tile/paleta y NO se decodifica con esta tabla.
+#
+# Los códigos 0x50-0x5F, 0x70-0x79, 0xB0-0xBF y 0xD0-0xD9 son las variantes de
+# paleta (bit 0x10) de los mismos caracteres; se incluyen para poder leerlas.
+#
+# Sintaxis: HH=carácter
+#   <sp> = espacio
+#   Los bytes no listados se extraen como [HH].
+
+0D=<sp>
+
+# Mayúsculas A-P
+40=A
+41=B
+42=C
+43=D
+44=E
+45=F
+46=G
+47=H
+48=I
+49=J
+4A=K
+4B=L
+4C=M
+4D=N
+4E=O
+4F=P
+
+# Mayúsculas Q-Z
+60=Q
+61=R
+62=S
+63=T
+64=U
+65=V
+66=W
+67=X
+68=Y
+69=Z
+
+# Minúsculas a-p
+A0=a
+A1=b
+A2=c
+A3=d
+A4=e
+A5=f
+A6=g
+A7=h
+A8=i
+A9=j
+AA=k
+AB=l
+AC=m
+AD=n
+AE=o
+AF=p
+
+# Minúsculas q-z
+C0=q
+C1=r
+C2=s
+C3=t
+C4=u
+C5=v
+C6=w
+C7=x
+C8=y
+C9=z
+
+# Variantes de paleta (+0x10) de las mayúsculas A-P
+50=A
+51=B
+52=C
+53=D
+54=E
+55=F
+56=G
+57=H
+58=I
+59=J
+5A=K
+5B=L
+5C=M
+5D=N
+5E=O
+5F=P
+
+# Variantes de paleta (+0x10) de las mayúsculas Q-Z
+70=Q
+71=R
+72=S
+73=T
+74=U
+75=V
+76=W
+77=X
+78=Y
+79=Z
+
+# Variantes de paleta (+0x10) de las minúsculas a-p
+B0=a
+B1=b
+B2=c
+B3=d
+B4=e
+B5=f
+B6=g
+B7=h
+B8=i
+B9=j
+BA=k
+BB=l
+BC=m
+BD=n
+BE=o
+BF=p
+
+# Variantes de paleta (+0x10) de las minúsculas q-z
+D0=q
+D1=r
+D2=s
+D3=t
+D4=u
+D5=v
+D6=w
+D7=x
+D8=y
+D9=z
+
+# Dígitos
+6A=1
+6B=2
+6C=3
+6D=4
+6E=5
+6F=6
+80=7
+81=8
+82=9
+83=0
+
+# Puntuación y signos
+84=×
+85='
+86=.
+95=,
+
+# Glifos españoles añadidos en los huecos de la fuente grande
+E0=á
+E1=é
+E2=í
+E3=ó
+E4=ú
+E5=ü
+E6=ñ
+88=Ó
+89=É
+8A=Ñ
+
+# Mitades inferiores de los glifos acentuados (lectura de la fila inferior
+# del diálogo/opciones y de las copias con variante de paleta).
+98=Ó
+99=É
+9A=Ñ
+F0=á
+F1=é
+F2=í
+F3=ó
+F4=ú
+F5=ü
+F6=ñ
+
+# --- Intro (fuente grande) ---
+# La fila superior usa 0x85 como apóstrofo; la inferior, 0x85 como coma y
+# 0x87 como punto. extract_all.py aplica estos ajustes locales al decodificar
+# las páginas comprimidas de la intro.

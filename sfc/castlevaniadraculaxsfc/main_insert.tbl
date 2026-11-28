@@ -1,0 +1,129 @@
+# main_insert.tbl
+# Tabla de codificación para la inserción.
+#
+# Dos tipos de línea:
+#   HH=carácter   -> mapea un código de glifo (byte bajo de celda) a su carácter.
+#   @carácter=HH  -> reemplazo explícito para inserción (carácter -> código).
+#
+# Los reemplazos @ se aplican después del mapeo normal. Las tildes, diéresis
+# y la eñe de la fuente grande ya tienen glifo propio; @ascii se usa para el
+# font pequeño ASCII (0x5B-0x5F).
+
+# --- Glifos base (canónicos) ---
+0D=<sp>
+
+40=A
+41=B
+42=C
+43=D
+44=E
+45=F
+46=G
+47=H
+48=I
+49=J
+4A=K
+4B=L
+4C=M
+4D=N
+4E=O
+4F=P
+
+60=Q
+61=R
+62=S
+63=T
+64=U
+65=V
+66=W
+67=X
+68=Y
+69=Z
+
+A0=a
+A1=b
+A2=c
+A3=d
+A4=e
+A5=f
+A6=g
+A7=h
+A8=i
+A9=j
+AA=k
+AB=l
+AC=m
+AD=n
+AE=o
+AF=p
+
+C0=q
+C1=r
+C2=s
+C3=t
+C4=u
+C5=v
+C6=w
+C7=x
+C8=y
+C9=z
+
+# Dígitos
+6A=1
+6B=2
+6C=3
+6D=4
+6E=5
+6F=6
+80=7
+81=8
+82=9
+83=0
+
+# Puntuación y signos: pares superior/inferior explícitos.
+84=×
+85='
+86=!
+86=.
+95=,
+E7=´
+E8=·
+E9=¡
+
+# --- Glifos españoles añadidos en los huecos de la fuente grande ---
+# Minúsculas (prioridad para historia/diálogo).
+E0=á
+E1=é
+E2=í
+E3=ó
+E4=ú
+E5=ü
+E6=ñ
+# Mayúsculas necesarias para los menús/HUD (CORAZÓN, ESTÉREO, DAÑO).
+88=Ó
+89=É
+8A=Ñ
+
+# --- Reemplazos para la fuente grande de la intro ---
+# Sintaxis: @intro:carácter=carácter_de_reemplazo
+# Se aplican antes de codificar la fila superior/inferior. Las tildes,
+# diéresis y la eñe ya tienen glifo propio, así que no se sustituyen.
+
+
+# --- Reemplazos para textos ASCII (Formatos A: aviso legal, créditos) ---
+# Sintaxis: @ascii:carácter=carácter_ASCII_de_reemplazo
+@ascii:ñ=n
+@ascii:Ñ=_
+@ascii:á=a
+@ascii:é=e
+@ascii:í=i
+@ascii:ó=o
+@ascii:ú=u
+@ascii:ü=u
+@ascii:Á=[
+@ascii:É=\
+@ascii:Í=]
+@ascii:Ó=^
+@ascii:Ú=U
+@ascii:Ü=U
+@ascii:¿=?

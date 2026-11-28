@@ -1,0 +1,1464 @@
+{
+  "schema": 1,
+  "comment": "Castlevania: Dracula X (USA) - textos traducidos al castellano. Los offsets son direcciones de fichero (LoROM).",
+  "blocks": {
+    "dialogue": {
+      "text_address": "0x008444",
+      "pointer_address": "0x000000",
+      "method": "pos_tilemap_dup",
+      "allocation_strategy": "in_place",
+      "note": "Registros de 132 bytes: [addr 0x4B00][64 celdas][FF FF]. Cada registro guarda la línea dos veces (2ª mitad = variante de paleta, bit 0x10). Se extrae la 1ª mitad y la inserción replica en la 2ª. Sin tabla de punteros: direccionamiento fijo.",
+      "messages": {
+        "0": {
+          "text_offset": "0x008446",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "Richter.",
+          "translated": "Richter!"
+        },
+        "1": {
+          "text_offset": "0x0084CA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "Thank you for saving me",
+          "translated": "¡Gracias por salvarme´"
+        },
+        "2": {
+          "text_offset": "0x00854E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "But Annet is trapped",
+          "translated": "¡Pero Annet está atrapada"
+        },
+        "3": {
+          "text_offset": "0x0085D2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "in another place.",
+          "translated": "en otro lugar!"
+        },
+        "4": {
+          "text_offset": "0x008656",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "Please  save her.",
+          "translated": "¡Por favor´ sálvala!"
+        },
+        "5": {
+          "text_offset": "0x0086DA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "Richter, my love.",
+          "translated": "¡Richter´ amor mío!"
+        },
+        "6": {
+          "text_offset": "0x00875E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "I knew you would rescue me.",
+          "translated": "¡Sabía que me rescatarías!"
+        },
+        "7": {
+          "text_offset": "0x0087E2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "But be very careful",
+          "translated": "Pero ten mucho cuidado´"
+        },
+        "8": {
+          "text_offset": "0x008866",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "the Count grows more",
+          "translated": "¡el Conde se hace más"
+        },
+        "9": {
+          "text_offset": "0x0088EA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 30,
+          "original": "powerful by the minute.",
+          "translated": "poderoso por momentos!"
+        }
+      }
+    },
+    "ui_labels": {
+      "text_address": "0x0081B0",
+      "pointer_address": "0x000000",
+      "method": "pos_tilemap",
+      "allocation_strategy": "in_place",
+      "note": "Etiquetas de HUD y menús. Formato B (tilemap posicionado). Cada mensaje es la palabra dentro de una cadena mayor; el resto de celdas (dígitos, gráficos) no se toca.",
+      "messages": {
+        "0": {
+          "text_offset": "0x0081B0",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "1": {
+          "text_offset": "0x0081C2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "2": {
+          "text_offset": "0x0081D4",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "3": {
+          "text_offset": "0x0081E6",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "4": {
+          "text_offset": "0x0081F8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "5": {
+          "text_offset": "0x00820A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "6": {
+          "text_offset": "0x00821C",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "7": {
+          "text_offset": "0x00822E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "8": {
+          "text_offset": "0x008242",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "STAGE",
+          "translated": "ETAPA"
+        },
+        "9": {
+          "text_offset": "0x008256",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 4,
+          "original": "LIFE",
+          "translated": "VIDA"
+        },
+        "10": {
+          "text_offset": "0x0082D2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 4,
+          "original": "LIFE",
+          "translated": "VIDA"
+        },
+        "11": {
+          "text_offset": "0x00827E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "HEART",
+          "translated": "CORAZÓN"
+        },
+        "12": {
+          "text_offset": "0x0082FA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "HEART",
+          "translated": "CORAZÓN"
+        },
+        "13": {
+          "text_offset": "0x0082A6",
+          "pointer_offset": "0x000000",
+          "original_bytes": 30,
+          "max_bytes": 30,
+          "max_length": 15,
+          "original": "NO DAMAGE BONUS",
+          "translated": " BONUS SIN DAÑO"
+        },
+        "14": {
+          "text_offset": "0x00834A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 30,
+          "max_bytes": 30,
+          "max_length": 15,
+          "original": "NO DAMAGE BONUS",
+          "translated": " BONUS SIN DAÑO"
+        },
+        "15": {
+          "text_offset": "0x008322",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SCORE",
+          "translated": "PUNTOS"
+        },
+        "16": {
+          "text_offset": "0x008376",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SCORE",
+          "translated": "PUNTOS"
+        },
+        "17": {
+          "text_offset": "0x008396",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "NEW GAME",
+          "translated": "EMPEZAR"
+        },
+        "18": {
+          "text_offset": "0x0083AA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "PASSWORD",
+          "translated": "CLAVE"
+        },
+        "19": {
+          "text_offset": "0x0083BE",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "OPTION",
+          "translated": "OPCIÓN"
+        }
+      }
+    },
+    "options": {
+      "text_address": "0x009E38",
+      "pointer_address": "0x000000",
+      "method": "pos_tilemap",
+      "allocation_strategy": "in_place",
+      "note": "Etiquetas de la pantalla de opciones. Formato B en buffer de tilemap fijo; cada etiqueta aparece varias veces (estados/paletas).",
+      "messages": {
+        "0": {
+          "text_offset": "0x009E38",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "CONTINUE",
+          "translated": "SEGUIR"
+        },
+        "1": {
+          "text_offset": "0x009E78",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "CONTINUE",
+          "translated": "SEGUIR"
+        },
+        "2": {
+          "text_offset": "0x009EB8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "PASSWORD",
+          "translated": "CLAVE"
+        },
+        "3": {
+          "text_offset": "0x009EF8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "PASSWORD",
+          "translated": "CLAVE"
+        },
+        "4": {
+          "text_offset": "0x00A0E4",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "CONTROL",
+          "translated": "CONTROL"
+        },
+        "5": {
+          "text_offset": "0x00A124",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "CONTROL",
+          "translated": "CONTROL"
+        },
+        "6": {
+          "text_offset": "0x00A100",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 4,
+          "original": "TYPE",
+          "translated": "TIPO"
+        },
+        "7": {
+          "text_offset": "0x00A140",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 4,
+          "original": "TYPE",
+          "translated": "TIPO"
+        },
+        "8": {
+          "text_offset": "0x00A17A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "ATTACK",
+          "translated": "ATAQUE"
+        },
+        "9": {
+          "text_offset": "0x00A1BA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "ATTACK",
+          "translated": "ATAQUE"
+        },
+        "10": {
+          "text_offset": "0x00A1FA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "JUMP",
+          "translated": "SALTO"
+        },
+        "11": {
+          "text_offset": "0x00A23A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 5,
+          "original": "JUMP",
+          "translated": "SALTO"
+        },
+        "12": {
+          "text_offset": "0x00A27A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 9,
+          "original": "ITEMCRASH",
+          "translated": "ESPECIAL"
+        },
+        "13": {
+          "text_offset": "0x00A2BA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 9,
+          "original": "ITEMCRASH",
+          "translated": "ESPECIAL"
+        },
+        "14": {
+          "text_offset": "0x00A2E4",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SOUND",
+          "translated": "SONIDO"
+        },
+        "15": {
+          "text_offset": "0x00A324",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SOUND",
+          "translated": "SONIDO"
+        },
+        "16": {
+          "text_offset": "0x00A384",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SOUND",
+          "translated": "SONIDO"
+        },
+        "17": {
+          "text_offset": "0x00A3D4",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 6,
+          "original": "SOUND",
+          "translated": "SONIDO"
+        },
+        "18": {
+          "text_offset": "0x00A35A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "STEREO",
+          "translated": "ESTÉREO"
+        },
+        "19": {
+          "text_offset": "0x00A39A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 7,
+          "original": "STEREO",
+          "translated": "ESTÉREO"
+        },
+        "20": {
+          "text_offset": "0x00A3AA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "MONAURAL",
+          "translated": "MONO"
+        },
+        "21": {
+          "text_offset": "0x00A3EA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 8,
+          "original": "MONAURAL",
+          "translated": "MONO"
+        }
+      }
+    },
+    "region_warning": {
+      "text_address": "0x008000",
+      "pointer_address": "0x000000",
+      "method": "pos_ascii",
+      "allocation_strategy": "in_place",
+      "note": "Aviso Multi5 / periféricos. Formato A (ASCII posicionado, espacio = 0x20). Cada línea lleva una dirección VRAM delante; 0xFE = salto de línea, 0xFF = fin.",
+      "messages": {
+        "0": {
+          "text_offset": "0x008002",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "THIS GAME PAK IS NOT",
+          "translated": "ESTE CARTUCHO NO SE"
+        },
+        "1": {
+          "text_offset": "0x008019",
+          "pointer_offset": "0x000000",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 17,
+          "original": "DESIGNED FOR YOUR",
+          "translated": "DISEÑÓ PARA TU"
+        },
+        "2": {
+          "text_offset": "0x00802D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 27,
+          "max_bytes": 27,
+          "max_length": 27,
+          "original": "SUPER FAMICOM OR SUPER NES:",
+          "translated": "SUPER FAMICOM O SUPER NES:"
+        },
+        "3": {
+          "text_offset": "0x00804B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "KONAMI CO:;LTD:",
+          "translated": "KONAMI CO:;LTD:"
+        },
+        "4": {
+          "text_offset": "0x00805D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "PLEASE CONNECT",
+          "translated": "CONECTA EL"
+        },
+        "5": {
+          "text_offset": "0x00806E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 18,
+          "original": "MULTIPLAYER 5 WITH",
+          "translated": "MULTIJUGADOR 5 DEL"
+        },
+        "6": {
+          "text_offset": "0x008083",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "2P SIDE:",
+          "translated": "LADO 2J:"
+        },
+        "7": {
+          "text_offset": "0x00808E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 25,
+          "max_bytes": 25,
+          "max_length": 25,
+          "original": "WHEN SUPER SCOPE OR MOUSE",
+          "translated": "SI EL SUPER SCOPE O RATÓN"
+        },
+        "8": {
+          "text_offset": "0x0080AA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 17,
+          "original": "IS CONNECTED WITH",
+          "translated": "ESTÁ CONECTADO AL"
+        },
+        "9": {
+          "text_offset": "0x0080BE",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "MULTIPLAYER 5;PLEASE",
+          "translated": "MULTIJUGADOR 5;"
+        },
+        "10": {
+          "text_offset": "0x0080D5",
+          "pointer_offset": "0x000000",
+          "original_bytes": 28,
+          "max_bytes": 28,
+          "max_length": 28,
+          "original": "TAKE AWAY THESE PERIPHERIES:",
+          "translated": "QUITA ESOS PERIFÉRICOS:"
+        }
+      }
+    },
+    "credits": {
+      "text_address": "0x0089F0",
+      "pointer_address": "0x000000",
+      "method": "pos_ascii",
+      "allocation_strategy": "in_place",
+      "note": "Título / créditos / copyright. Formato A (ASCII posicionado, espacio = 0x00). Varias copias con distinta dirección VRAM.",
+      "messages": {
+        "0": {
+          "text_offset": "0x0089F2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "@1995 KONAMI",
+          "translated": "@1995 KONAMI"
+        },
+        "1": {
+          "text_offset": "0x008A02",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "ALL RIGHTS RESERVED:",
+          "translated": "DERECHOS RESERVADOS:"
+        },
+        "2": {
+          "text_offset": "0x008A19",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "LICENSED BY NINTENDO",
+          "translated": "LICENCIA DE NINTENDO"
+        },
+        "3": {
+          "text_offset": "0x008A30",
+          "pointer_offset": "0x000000",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 10,
+          "original": "DRACULA XX",
+          "translated": "DRACULA XX"
+        },
+        "4": {
+          "text_offset": "0x008A3D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "CASTLEVANIA",
+          "translated": "CASTLEVANIA"
+        },
+        "5": {
+          "text_offset": "0x008A4B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "DRACULA X",
+          "translated": "DRACULA X"
+        },
+        "6": {
+          "text_offset": "0x008A57",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "@1995 KONAMI",
+          "translated": "@1995 KONAMI"
+        },
+        "7": {
+          "text_offset": "0x008A67",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "ALL RIGHTS RESERVED:",
+          "translated": "DERECHOS RESERVADOS:"
+        },
+        "8": {
+          "text_offset": "0x008A7E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "@1995 KONAMI",
+          "translated": "@1995 KONAMI"
+        },
+        "9": {
+          "text_offset": "0x008A8E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "ALL RIGHTS RESERVED:",
+          "translated": "DERECHOS RESERVADOS:"
+        },
+        "10": {
+          "text_offset": "0x008AA5",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "@1995 KONAMI",
+          "translated": "@1995 KONAMI"
+        },
+        "11": {
+          "text_offset": "0x008AB5",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "ALL RIGHTS RESERVED:",
+          "translated": "DERECHOS RESERVADOS:"
+        },
+        "12": {
+          "text_offset": "0x008ACC",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "STAGE NO",
+          "translated": "ETAPA NO"
+        },
+        "13": {
+          "text_offset": "0x008AD7",
+          "pointer_offset": "0x000000",
+          "original_bytes": 7,
+          "max_bytes": 7,
+          "max_length": 7,
+          "original": "AREA NO",
+          "translated": "ZONA NO"
+        },
+        "14": {
+          "text_offset": "0x008AE1",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "THIS GAME PAK IS NOT",
+          "translated": "ESTE CARTUCHO NO SE"
+        },
+        "15": {
+          "text_offset": "0x008AF8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 16,
+          "original": "DESIGNE FOR YOUR",
+          "translated": "DISEÑÓ PARA TU"
+        },
+        "16": {
+          "text_offset": "0x008B0B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 27,
+          "max_bytes": 27,
+          "max_length": 27,
+          "original": "SUPER FAMICOM OR SUPER NES:",
+          "translated": "SUPER FAMICOM O SUPER NES:"
+        },
+        "17": {
+          "text_offset": "0x008B29",
+          "pointer_offset": "0x000000",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 16,
+          "original": "KONAMI CO:; LTD:",
+          "translated": "KONAMI CO:; LTD:"
+        }
+      }
+    },
+    "intro_p1": {
+      "text_address": "0x19F4D7",
+      "pointer_address": "0x010222",
+      "method": "konami_tilemap_page",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 1 (bloque Konami 0x19F4D7). Tilemap 32x32; cada línea ocupa dos filas de 32 celdas (superior/inferior).",
+      "messages": {
+        "0": {
+          "text_offset": "0x0000C0",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Transylvania.",
+          "translated": "Transilvania."
+        },
+        "1": {
+          "text_offset": "0x000180",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "The Middle Ages....",
+          "translated": "La Edad Media...."
+        },
+        "2": {
+          "text_offset": "0x000240",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "An evil Darkness had",
+          "translated": "Una maldad oscura cayó"
+        },
+        "3": {
+          "text_offset": "0x000300",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "befallen the land,",
+          "translated": "sobre la tierra, dando"
+        },
+        "4": {
+          "text_offset": "0x0003C0",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "giving rise to sinister",
+          "translated": "lugar a siniestras"
+        },
+        "5": {
+          "text_offset": "0x000480",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "vampire legends.",
+          "translated": "leyendas de vampiros."
+        },
+        "6": {
+          "text_offset": "0x000600",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Until now the people of",
+          "translated": "Hasta ahora la gente de"
+        },
+        "7": {
+          "text_offset": "0x0006C0",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Transylvania had grown",
+          "translated": "Transilvania había"
+        },
+        "8": {
+          "text_offset": "0x000780",
+          "pointer_offset": "0x010222",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "accustomed to their",
+          "translated": "vivido acostumbrada a su"
+        }
+      }
+    },
+    "intro_p2": {
+      "text_address": "0x19F748",
+      "pointer_address": "0x01022F",
+      "method": "konami_tilemap_page",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 2, líneas completas (bloque 0x19F748). La última línea de la página continúa en la página 3.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000040",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "peaceful existence,",
+          "translated": "pacífica existencia,"
+        },
+        "1": {
+          "text_offset": "0x000100",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "secure in the knowledge",
+          "translated": "segura sabiendo que su"
+        },
+        "2": {
+          "text_offset": "0x0001C0",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "that their famed hero,",
+          "translated": "afamado héroe, Simon"
+        },
+        "3": {
+          "text_offset": "0x000280",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Simon Belmont, had",
+          "translated": "Belmont, había sellado"
+        },
+        "4": {
+          "text_offset": "0x000340",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "sealed the fate of",
+          "translated": "el destino del Conde"
+        },
+        "5": {
+          "text_offset": "0x000400",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Count Dracula several",
+          "translated": "Drácula varios siglos"
+        },
+        "6": {
+          "text_offset": "0x0004C0",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "hundred years prior.",
+          "translated": "atrás."
+        },
+        "7": {
+          "text_offset": "0x000640",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Wicked townsfolk,",
+          "translated": "Malvados aldeanos,"
+        },
+        "8": {
+          "text_offset": "0x000700",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "possessed by the Darkness",
+          "translated": "poseídos por las sombras"
+        }
+      }
+    },
+    "intro_p2_last_top": {
+      "text_address": "0x19F748",
+      "pointer_address": "0x01022F",
+      "method": "konami_tilemap_top",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 2, fila 31: solo la mitad superior de la línea 'conspired to revive'. La mitad inferior está al inicio de la página 3 (bloque 0x191F09).",
+      "messages": {
+        "0": {
+          "text_offset": "0x0007C0",
+          "pointer_offset": "0x01022F",
+          "original_bytes": 64,
+          "max_bytes": 64,
+          "max_length": 28,
+          "original": "conspired to revive",
+          "translated": "conspiraron para revivir"
+        }
+      }
+    },
+    "intro_p3_bottom": {
+      "text_address": "0x191F09",
+      "pointer_address": "0x010237",
+      "method": "konami_tilemap_bottom",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 3, fila 0: solo la mitad inferior de la línea que empieza al final de la página 2.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000000",
+          "pointer_offset": "0x010237",
+          "original_bytes": 64,
+          "max_bytes": 64,
+          "max_length": 28,
+          "original": "conspired to revive",
+          "translated": "conspiraron para revivir"
+        }
+      }
+    },
+    "intro_p3": {
+      "text_address": "0x191F09",
+      "pointer_address": "0x010237",
+      "method": "konami_tilemap_page",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 3, líneas completas (bloque 0x191F09).",
+      "messages": {
+        "0": {
+          "text_offset": "0x000080",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "the King of Blood....",
+          "translated": "al Rey de Sangre..."
+        },
+        "1": {
+          "text_offset": "0x000140",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Dracula, now undead once",
+          "translated": "Drácula, ahora no muerto"
+        },
+        "2": {
+          "text_offset": "0x000200",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "more, plotted to exact",
+          "translated": "de nuevo, tramaba"
+        },
+        "3": {
+          "text_offset": "0x0002C0",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "revenge upon the",
+          "translated": "vengarse del"
+        },
+        "4": {
+          "text_offset": "0x000380",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "descendant of the family",
+          "translated": "descendiente de la"
+        },
+        "5": {
+          "text_offset": "0x000440",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "that destroyed him...",
+          "translated": "familia destructora..."
+        },
+        "6": {
+          "text_offset": "0x000500",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Richter Belmont.",
+          "translated": "Richter Belmont."
+        },
+        "7": {
+          "text_offset": "0x000680",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "The Prince of Evil",
+          "translated": "El Príncipe del Mal"
+        },
+        "8": {
+          "text_offset": "0x000740",
+          "pointer_offset": "0x010237",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "viciously attacked the",
+          "translated": "atacó sin piedad el"
+        }
+      }
+    },
+    "intro_p4": {
+      "text_address": "0x192184",
+      "pointer_address": "0x01023F",
+      "method": "konami_tilemap_page",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 4 (bloque 0x192184).",
+      "messages": {
+        "0": {
+          "text_offset": "0x000000",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "town with his unholy",
+          "translated": "pueblo con su legión"
+        },
+        "1": {
+          "text_offset": "0x0000C0",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "legion.",
+          "translated": "impía."
+        },
+        "2": {
+          "text_offset": "0x000180",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "He snatched away",
+          "translated": "Le arrebató a Richter a"
+        },
+        "3": {
+          "text_offset": "0x000240",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Richter's girlfriend,",
+          "translated": "su novia, Annet, y a su"
+        },
+        "4": {
+          "text_offset": "0x000300",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Annet and her sister,",
+          "translated": "hermana María."
+        },
+        "5": {
+          "text_offset": "0x0003C0",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Maria.",
+          "translated": "Encerrándolas en su vil"
+        },
+        "6": {
+          "text_offset": "0x000480",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Imprisoning them in his",
+          "translated": "castillo, acecha a la"
+        },
+        "7": {
+          "text_offset": "0x000540",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "vile castle, he lies in",
+          "translated": "espera de que Richter"
+        },
+        "8": {
+          "text_offset": "0x000600",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "wait for Richter to",
+          "translated": "intente venir a"
+        },
+        "9": {
+          "text_offset": "0x0006C0",
+          "pointer_offset": "0x01023F",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "attempt a rescue.",
+          "translated": "rescatarlas."
+        }
+      }
+    },
+    "intro_p5": {
+      "text_address": "0x1923EB",
+      "pointer_address": "0x010247",
+      "method": "konami_tilemap_page",
+      "allocation_strategy": "free_space_pool",
+      "note": "Intro, página 5 (bloque 0x1923EB).",
+      "messages": {
+        "0": {
+          "text_offset": "0x000040",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Richter, burdened by",
+          "translated": "Richter, abrumado por su"
+        },
+        "1": {
+          "text_offset": "0x000100",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "his destiny, left for",
+          "translated": "destino, partió hacia el"
+        },
+        "2": {
+          "text_offset": "0x0001C0",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Dracula's castle with",
+          "translated": "castillo de Drácula con"
+        },
+        "3": {
+          "text_offset": "0x000280",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "his legendary ancestral",
+          "translated": "su legendario látigo"
+        },
+        "4": {
+          "text_offset": "0x000340",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "whip, the determination",
+          "translated": "ancestral, determinado a"
+        },
+        "5": {
+          "text_offset": "0x000400",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "to save his loved ones",
+          "translated": "salvar a sus seres"
+        },
+        "6": {
+          "text_offset": "0x0004C0",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "and the resolve to send",
+          "translated": "queridos y resuelto a"
+        },
+        "7": {
+          "text_offset": "0x000580",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "Dracula to eternal",
+          "translated": "enviar a Drácula a la"
+        },
+        "8": {
+          "text_offset": "0x000640",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "damnation once and for",
+          "translated": "condenación eterna de"
+        },
+        "9": {
+          "text_offset": "0x000700",
+          "pointer_offset": "0x010247",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 28,
+          "original": "all.",
+          "translated": "una vez por todas."
+        }
+      }
+    },
+    "credits_staff_1": {
+      "text_address": "0x19DA00",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000040",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "DIRECTOR",
+          "translated": "DIRECTOR"
+        },
+        "1": {
+          "text_offset": "0x000280",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "PROGRAMMER",
+          "translated": "PROGRAMADOR"
+        },
+        "2": {
+          "text_offset": "0x0004C0",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "MAIN PROGRAMMER",
+          "translated": "PROGRAMADOR PRINCIPAL"
+        }
+      }
+    },
+    "credits_staff_2": {
+      "text_address": "0x19DC32",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000040",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "MAIN CHARACTER",
+          "translated": "PERSONAJE PRINCIPAL"
+        },
+        "1": {
+          "text_offset": "0x000280",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "CHARACTER",
+          "translated": "PERSONAJE"
+        },
+        "2": {
+          "text_offset": "0x0004C0",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "CHARACTER",
+          "translated": "PERSONAJE"
+        },
+        "3": {
+          "text_offset": "0x000700",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "CHARACTER",
+          "translated": "PERSONAJE"
+        }
+      }
+    },
+    "credits_staff_3": {
+      "text_address": "0x19DE12",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000300",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "SOUND DESIGN",
+          "translated": "DISEÑO DE SONIDO"
+        },
+        "1": {
+          "text_offset": "0x000540",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "SOUND DESIGN",
+          "translated": "DISEÑO DE SONIDO"
+        },
+        "2": {
+          "text_offset": "0x000780",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "SOUND DESIGN",
+          "translated": "DISEÑO DE SONIDO"
+        }
+      }
+    },
+    "credits_staff_4": {
+      "text_address": "0x19DF86",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x0001C0",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "SOUND DESIGN",
+          "translated": "DISEÑO DE SONIDO"
+        },
+        "1": {
+          "text_offset": "0x000580",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "SPECIAL THANKS",
+          "translated": "AGRADECIMIENTOS ESPECIALES"
+        }
+      }
+    },
+    "credits_staff_5": {
+      "text_address": "0x19E1B3",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000640",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "PRODUCER",
+          "translated": "PRODUCTOR"
+        }
+      }
+    },
+    "credits_staff_6": {
+      "text_address": "0x19E3A2",
+      "pointer_address": "0x000000",
+      "method": "konami_credit_row",
+      "allocation_strategy": "free_space_pool",
+      "note": "Créditos finales; roles en filas de 32 celdas. La fila siguiente contiene las mitades inferiores. Los nombres propios son gráficos y no se modifican.",
+      "messages": {
+        "0": {
+          "text_offset": "0x000340",
+          "pointer_offset": "0x000000",
+          "original_bytes": 128,
+          "max_bytes": 128,
+          "max_length": 32,
+          "original": "PRODUCED BY",
+          "translated": "PRODUCIDO POR"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+; credits_roll.tbl - tabla del roll de créditos final
+; A5 = espacio; A6 = O; A7..B4 = A..N; B5..BF = P..Z.
+; Los caracteres ausentes de la fuente del roll se representan como [HH].
+A5= 
+A6=O
+A7=A
+A8=B
+A9=C
+AA=D
+AB=E
+AC=F
+AD=G
+AE=H
+AF=I
+B0=J
+B1=K
+B2=L
+B3=M
+B4=N
+B5=P
+B6=Q
+B7=R
+B8=S
+B9=T
+BA=U
+BB=V
+BC=W
+BD=X
+BE=Y
+BF=Z

@@ -1,0 +1,17 @@
+; subtitle.tbl - AND THE SECRET MISSION (Game Gear)
+; Mapa byte=código de la fuente principal -> carácter.
+; subtitle.png contiene 12 celdas: A N D T H E S C R M I O.
+; Los códigos son los de main_insert.tbl/main_extract.tbl.
+0B=A
+18=N
+0E=D
+1D=T
+12=H
+0F=E
+1C=S
+0D=C
+1B=R
+17=M
+13=I
+01=O
+00= 

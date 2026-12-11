@@ -1,0 +1,90 @@
+; main_extract.tbl - tabla de extraccion (byte de ROM -> caracter)
+; Proyecto: Asterix and the Secret Mission (Game Gear)
+; Formato: HH=caracter   (el caracter puede ser un espacio)
+; Los bytes no listados se extraen como [HH]
+;
+; La pagina de codigos es la misma que la de la version Master System:
+; mayusculas sin O (comparte glifo con el 0), minusculas, digitos y
+; algunos acentos europeos.
+
+00= 
+01=O
+02=1
+03=2
+04=3
+05=4
+06=5
+07=6
+08=7
+09=8
+0A=9
+0B=A
+0C=B
+0D=C
+0E=D
+0F=E
+10=F
+11=G
+12=H
+13=I
+14=J
+15=K
+16=L
+17=M
+18=N
+19=P
+1A=Q
+1B=R
+1C=S
+1D=T
+1E=U
+1F=V
+20=W
+21=X
+22=Y
+23=Z
+24=!
+25='
+26=?
+27=.
+2A=,
+2B=-
+2D=&
+2E="
+2F=©
+30=/
+32=a
+33=b
+34=c
+35=d
+36=e
+37=f
+38=g
+39=h
+3A=i
+; 3B = marca/acento suelto (sin uso en el texto)
+3C=j
+3D=k
+3E=l
+3F=m
+40=n
+41=o
+42=p
+43=q
+44=r
+45=s
+49=t
+4A=u
+4B=v
+4C=w
+4D=x
+4E=y
+4F=z
+50=ü
+51=ö
+52=ä
+54=ß
+55=é
+56=è
+57='
+59=à

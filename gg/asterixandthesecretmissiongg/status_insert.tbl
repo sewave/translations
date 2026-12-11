@@ -1,0 +1,15 @@
+; status_insert.tbl - barra de estado (caracter -> tile de VRAM)
+; Para VIDA/MARCA se reutilizan los glifos de LIFE/SCORE: hay que dibujar
+; V,D,A,M en status.png sobre AE, B0, B1 y B2 respectivamente.
+AE=V
+AE=L
+AF=I
+B0=D
+B0=F
+B1=A
+B1=E
+B2=M
+B2=S
+B3=C
+B4=O
+B5=R

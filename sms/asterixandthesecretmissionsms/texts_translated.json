@@ -1,0 +1,1295 @@
+{
+ "schema": 1,
+ "comment": "Asterix and the Secret Mission (SMS) - textos del motor de texto. Cada mensaje incluye su prefijo de comando como escapes [HH]. Terminador de cadena: 0xFF (no incluido en el texto). Máximo 30 caracteres visibles por línea. terminator=false: el tramo no acaba en 0xFF y la inserción no escribe terminador (sólo rellena con espacios).",
+ "blocks": {
+  "menu_prompts": {
+   "text_address": "0x0005C4",
+   "pointer_address": "0x000000",
+   "method": "ff_terminated_script",
+   "allocation_strategy": "in_place",
+   "note": "Selección de jugador/escenario y nombres. Estrategia in_situ: no se puede alargar la línea; se rellena con espacios si sobra. Ocupado por los textos originales: 73 bytes.",
+   "messages": {
+    "0": {
+     "text_offset": "0x0005C4",
+     "pointer_offset": "0x000000",
+     "original_bytes": 24,
+     "max_bytes": 24,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[8C][79]PLEASE SELECT PLAYER?",
+     "translated": "[8C][79]SELECCIONA PERSONAJE"
+    },
+    "1": {
+     "text_offset": "0x0005DC",
+     "pointer_offset": "0x000000",
+     "original_bytes": 10,
+     "max_bytes": 10,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[9A][7A]ASTERIX",
+     "translated": "[9A][7A]ASTERIX"
+    },
+    "2": {
+     "text_offset": "0x0005E6",
+     "pointer_offset": "0x000000",
+     "original_bytes": 9,
+     "max_bytes": 9,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[5A][7B]OBELIX",
+     "translated": "[5A][7B]OBELIX"
+    },
+    "3": {
+     "text_offset": "0x0005F1",
+     "pointer_offset": "0x000000",
+     "original_bytes": 30,
+     "max_bytes": 30,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[46][79]PLEASE SELECT STAGE NUMBER?",
+     "translated": "[46][79]SELECCIONA NIVEL"
+    }
+   },
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "credits_license": {
+   "text_address": "0x0170BD",
+   "pointer_address": "0x000000",
+   "method": "ff_terminated_script",
+   "allocation_strategy": "in_place",
+   "note": "Pantallas de licencia y créditos (© SEGA / Goscinny-Uderzo). Formato del guion: cada registro es [dirLo][dirHi]texto 0xFF, donde la dirección es la de la name table (0x3740 + fila*0x40 + columna*2) con el bit 0x4000 de escritura; los registros de cola (p/q/g/y) son registros aparte con su propia dirección, así que la columna de cada cola se fija cambiando el prefijo de dirección (free_prefix). Ocupado por los textos originales: 422 bytes.",
+   "messages": {
+    "0": {
+     "text_offset": "0x0170BD",
+     "pointer_offset": "0x000000",
+     "original_bytes": 17,
+     "max_bytes": 17,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[02][79]\"Characters of",
+     "translated": "[02][79]\"Personajes de"
+    },
+    "1": {
+     "text_offset": "0x0170CE",
+     "pointer_offset": "0x000000",
+     "original_bytes": 33,
+     "max_bytes": 33,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[82][79]'The Adventures of Asterix the",
+     "translated": "[82][79]'Las aventuras de Astérix el"
+    },
+    "2": {
+     "text_offset": "0x0170EF",
+     "pointer_offset": "0x000000",
+     "original_bytes": 8,
+     "max_bytes": 8,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[04][7A]Gaul'",
+     "translated": "[04][7A]Galo'"
+    },
+    "3": {
+     "text_offset": "0x0170F7",
+     "pointer_offset": "0x000000",
+     "original_bytes": 34,
+     "max_bytes": 34,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[82][7A]© 1993 LES EDITIONS ALBERT RENE",
+     "translated": "[82][7A]©1993 LES EDITIONS ALBERT RENÉ"
+    },
+    "4": {
+     "text_offset": "0x017119",
+     "pointer_offset": "0x000000",
+     "original_bytes": 20,
+     "max_bytes": 20,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[02][7B]/ GOSCINNY-UDERZO",
+     "translated": "[02][7B]/ GOSCINNY-UDERZO"
+    },
+    "5": {
+     "text_offset": "0x01712D",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[82][7B]VIDEO Game & Computer Program",
+     "translated": "[82][7B]Video-Juego"
+    },
+    "6": {
+     "text_offset": "0x01714D",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[E2][7B][47]",
+     "translated": "[52][79][3B]"
+    },
+    "7": {
+     "text_offset": "0x017151",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[F4][7B][3B]",
+     "translated": "[D4][7B][3B]"
+    },
+    "8": {
+     "text_offset": "0x017155",
+     "pointer_offset": "0x000000",
+     "original_bytes": 10,
+     "max_bytes": 10,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[02][7C]© SEGA\"",
+     "translated": "[9A][7B]©SEGA\""
+    },
+    "9": {
+     "text_offset": "0x017161",
+     "pointer_offset": "0x000000",
+     "original_bytes": 25,
+     "max_bytes": 25,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[C2][78]\"This product has been",
+     "translated": "[C2][78]\"Este producto ha sido"
+    },
+    "10": {
+     "text_offset": "0x01717A",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[0E][79][47]",
+     "translated": "[0E][79][47]"
+    },
+    "11": {
+     "text_offset": "0x01717E",
+     "pointer_offset": "0x000000",
+     "original_bytes": 30,
+     "max_bytes": 30,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[42][79]manufactured and sold under",
+     "translated": "[42][79]fabricado y vendido con"
+    },
+    "12": {
+     "text_offset": "0x01719C",
+     "pointer_offset": "0x000000",
+     "original_bytes": 28,
+     "max_bytes": 28,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[C2][79]license from LES EDITIONS",
+     "translated": "[C2][79]licencia de LES EDITIONS"
+    },
+    "13": {
+     "text_offset": "0x0171B8",
+     "pointer_offset": "0x000000",
+     "original_bytes": 15,
+     "max_bytes": 15,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[42][7A]ALBERT RENE.",
+     "translated": "[42][7A]ALBERT RENÉ."
+    },
+    "14": {
+     "text_offset": "0x0171C7",
+     "pointer_offset": "0x000000",
+     "original_bytes": 23,
+     "max_bytes": 23,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[C2][7A]All reproduction and",
+     "translated": "[C2][7A]Reservados todos los"
+    },
+    "15": {
+     "text_offset": "0x0171DE",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[0E][7B][47]",
+     "translated": "[96][79][53]"
+    },
+    "16": {
+     "text_offset": "0x0171E2",
+     "pointer_offset": "0x000000",
+     "original_bytes": 27,
+     "max_bytes": 27,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[42][7B]representation rights to",
+     "translated": "[42][7B]derechos de reproducción"
+    },
+    "17": {
+     "text_offset": "0x0171FD",
+     "pointer_offset": "0x000000",
+     "original_bytes": 19,
+     "max_bytes": 19,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[86][7B][47]              [3B]",
+     "translated": "[9E][7B][47]               "
+    },
+    "18": {
+     "text_offset": "0x017210",
+     "pointer_offset": "0x000000",
+     "original_bytes": 33,
+     "max_bytes": 33,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[C2][7B]'The Adventures of Asterix the",
+     "translated": "[C2][7B]sobre 'Las Aventuras de"
+    },
+    "19": {
+     "text_offset": "0x017231",
+     "pointer_offset": "0x000000",
+     "original_bytes": 24,
+     "max_bytes": 24,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[42][7C]Gaul' are reserved to",
+     "translated": "[42][7C]Astérix el Galo' de"
+    },
+    "20": {
+     "text_offset": "0x017249",
+     "pointer_offset": "0x000000",
+     "original_bytes": 28,
+     "max_bytes": 28,
+     "max_length": 30,
+     "terminator": true,
+     "original": "[C2][7C]LES EDITIONS ALBERT RENE.",
+     "translated": "[C2][7C]LES EDITIONS ALBERT RENÉ."
+    }
+   },
+   "free_prefix": true,
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "narration_screen": {
+   "text_address": "0x02D137",
+   "pointer_address": "0x000A3E",
+   "method": "row_screen_codec",
+   "allocation_strategy": "reallocated",
+   "note": "Pantalla de narración completa: 81 filas de 32 caracteres que el motor descomprime en 0xCB00 con un códec de máscara + delta (0x23CF). Los 12 mensajes (inglés, francés, alemán) van separados por 0xFF y están indexados en la tabla de carga del banco 11 (palabra en 0x000A3E). Las filas 40-80 son la capa de colas (los descendentes de p/q/g/y/j); insert_all la rehace para los mensajes traducidos. El bloque se recoloca si la traducción no cabe donde está. Ocupado por los textos originales: 1297 de 2592 bytes.",
+   "rows": 81,
+   "old_size": "0x05B6",
+   "row_bytes": 32,
+   "bank": 11,
+   "bank_base": 32768,
+   "screen": "8081c0b680c1b780c9b9b680bfb6b5bab4bac0b2be80c2beb2c0c9c580bac580b8c4c1ccbac0b880bac080b280b4b2ceb6a78080808080808080808080808080808080808080808080808080808080808080ff80a2c1caa5cbb680b7c1cac0b580c9b9c4b6b680c1b780c9b9b680c2beb2c0c9c580ab80cbb6c4ce80b8c1c1b5a780809380b9b6b2c4b580c9b9b2c980c9b9b680c2bac4b2c9b6c580b9b2cbb680c1c0b680c1b780c9b9b680c2beb2c0c9c5a78080808080808080808080808080808080808080808080808080808080808080ff809380ccc1c0b5b6c480bab780c9b9b6809bc1bfb2c080c5c1beb5bab6c4c580b9b2cbb680b2c9c9b2b4bdb6b58091b2cabe80c5bac0b4b680ccb680beb6b7c9a78080808080808080808080808080808080808080808080808080808080808080ff809db9b680beb2c5c980c2beb2c0c980bac580b4b2c4b6b7cabebece80b8cab2c4b5b6b580bac080b280c5b9c4bac0b680c0b6b2c480b9b6c4b6a78080808080808080808080808080808080808080808080808080808080808080ff8096d7cac0b680b5b6c580c2beb2c0c9b6c580bfd5b5bab4bac0b2beb6c580c2c1cac5c5b680b5b2c0c580cac0b680b4b2cbb6a78080808080808080808080808080808080808080808080808080808080808080ff809fc1cac580b2cbb6cf80c9c4c1cacbd580c9c4c1bac580c2beb2c0c9b6c5abb3c4b2cbc1a78094d7b2ba80b6c0c9b6c0b5ca80b5bac4b680c3cab680beb6c580c2bac4b2c9b6c580c2c1c5c5d6b5b6c0c980bed7cac0b680b5b6c580c2beb2c0c9b6c5a78080808080808080808080808080808080808080808080808080808080808080ff8094b680bfb680b5b6bfb2c0b5b680c5ba80beb6c580c5c1beb5b2c9c580c4c1bfb2bac0c580c1c0c980b2c9c9b2c3cad580c0c1c9c4b680cbbabebeb2b8b680b5b6c2cabac580c3cab680c0c1cac580c5c1bfbfb6c580c2b2c4c9bac5a78080808080808080808080808080808080808080808080808080808080808080ff8096b280b5b6c4c0bad6c4b680c2beb2c0c9b680b6c5c980c5c1bab8c0b6cac5b6bfb6c0c980b8b2c4b5d5b680b5b2c0c580cac080c5b2c0b4c9cab2bac4b680c2c4d6c580b5a5bab4baa78080808080808080808080808080808080808080808080808080808080808080ff808fbac0b6c580b5b6c48092b6babebdc4d2cac9b6c480ccd2b4b9c5c980bac080b6bac0b6c48092d1b9beb6a78080808080808080808080808080808080808080808080808080808080808080ff808eca80b9b2c5c980b5c4b6ba8092b6babebdc4d2cac9b6c480b8b6b7cac0b5b6c080ab80c5b6b9c480b8cac9a7808fbac0b680b5b6c48099b7beb2c0cfb6c080c5c1bebe80c5bab4b980b2c0b8b6b3bebab4b980b3b6ba80b5b6c08099bac4b2c9b6c080b3b6b7bac0b5b6c0a78080808080808080808080808080808080808080808080808080808080808080ff8081b380b5bab680c4d1bfbac5b4b9b6c0809cc1beb5b2c9b6c080ccc1b9be8091b2cabe80ccd2b9c4b6c0b580cac0c5b6c4b6c4808bb3ccb6c5b6c0b9b6bac980b2c0b2b8b6b8c4bab7b7b6c080b9b2b3b6c0a78080808080808080808080808080808080808080808080808080808080808080ff808ebab680beb6c9cfc9b68099b7beb2c0cfb680ccbac4b580c5c1c4b8c5b2bf80bac080b6bac0b6bf809cb4b9c4b6bac080bac080b5b6c48098d2b9b680b3b6b9d0c9b6c9a78080808080808080808080808080808080808080808080808080808080808080ff80808080808080808080808080808080808080808080c7808080808080808080c68080808080c680808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c78080808080808080808080d380c68080808080808080808080808080808080808080808080c78080808080808080808080808080808080808080808080c780808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c780808080808080808080808080808080d380bb808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c780808080808080808080808080808080808080c780808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c78080808080808080808080808080808080808080808080808080808080808080c880808080808080c780808080808080c780808080808080808080808080808080808080c780808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c88080808080808080808080808080c680808080c780808080c8808080808080808080808080808080c7808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c780808080808080808080808080c680808080808080808080c680808080808080808080808080808080808080808080808080c780808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080bb808080808080808080808080808080bb80808080808080808080808080808080808080808080808080808080808080808080c680808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c680c680808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080c680808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080000000000000000000000000000000000000",
+   "messages": {
+    "0": {
+     "text_offset": "0x000000",
+     "pointer_offset": "0x000000",
+     "original_bytes": 82,
+     "max_bytes": 82,
+     "max_length": 32,
+     "terminator": true,
+     "original": " One of the medicinal plants is growing in a caye.                                ",
+     "translated": " One of the medicinal plants is growing in a cave.                                "
+    },
+    "1": {
+     "text_offset": "0x000053",
+     "pointer_offset": "0x000000",
+     "original_bytes": 128,
+     "max_bytes": 128,
+     "max_length": 32,
+     "terminator": true,
+     "original": " You've found three of the plants - very good.  I heard that the pirates have one of the plants.                                ",
+     "translated": " You've found three of the plants - very good.  I heard that the pirates have one of the plants.                                "
+    },
+    "2": {
+     "text_offset": "0x0000D4",
+     "pointer_offset": "0x000000",
+     "original_bytes": 97,
+     "max_bytes": 97,
+     "max_length": 32,
+     "terminator": true,
+     "original": " I wonder if the Roman soldiers have attacked Gaul since we left.                                ",
+     "translated": " I wonder if the Roman soldiers have attacked Gaul since we left.                                "
+    },
+    "3": {
+     "text_offset": "0x000136",
+     "pointer_offset": "0x000000",
+     "original_bytes": 91,
+     "max_bytes": 91,
+     "max_length": 32,
+     "terminator": true,
+     "original": " The last plant is carefully guarded in a shrine near here.                                ",
+     "translated": " The last plant is carefully guarded in a shrine near here.                                "
+    },
+    "4": {
+     "text_offset": "0x000192",
+     "pointer_offset": "0x000000",
+     "original_bytes": 84,
+     "max_bytes": 84,
+     "max_length": 32,
+     "terminator": true,
+     "original": " L’une des plantes médicinales pousse dans une cave.                                ",
+     "translated": " Una de las plantas medicinales crece en una cueva."
+    },
+    "5": {
+     "text_offset": "0x0001E7",
+     "pointer_offset": "0x000000",
+     "original_bytes": 133,
+     "max_bytes": 133,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Vous avez trouvé trois plantes-bravo. J’ai entendu dire que les pirates possèdent l’une des plantes.                                ",
+     "translated": " Ya has encontrado tres plantas, muy bien. He oído que los piratas tienen una de las plantas."
+    },
+    "6": {
+     "text_offset": "0x00026D",
+     "pointer_offset": "0x000000",
+     "original_bytes": 126,
+     "max_bytes": 126,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Je me demande si les soldats romains ont attaqué notre village depuis que nous sommes partis.                                ",
+     "translated": " Me pregunto si los romanos han atacado la Galia desde que salimos."
+    },
+    "7": {
+     "text_offset": "0x0002EC",
+     "pointer_offset": "0x000000",
+     "original_bytes": 107,
+     "max_bytes": 107,
+     "max_length": 32,
+     "terminator": true,
+     "original": " La dernière plante est soigneusement gardée dans un sanctuaire près d'ici.                                ",
+     "translated": " La última planta está bien guardada en un santuario de aquí cerca."
+    },
+    "8": {
+     "text_offset": "0x000358",
+     "pointer_offset": "0x000000",
+     "original_bytes": 77,
+     "max_bytes": 77,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Eines der Heilkräuter wächst in einer Höhle.                                ",
+     "translated": " Eines der Heilkräuter wächst in einer Höhle.                                "
+    },
+    "9": {
+     "text_offset": "0x0003A6",
+     "pointer_offset": "0x000000",
+     "original_bytes": 142,
+     "max_bytes": 142,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Du hast drei Heilkräuter gefunden - sehr gut. Eine der Pflanzen soll sich angeblich bei den Piraten befinden.                                ",
+     "translated": " Du hast drei Heilkräuter gefunden - sehr gut. Eine der Pflanzen soll sich angeblich bei den Piraten befinden.                                "
+    },
+    "10": {
+     "text_offset": "0x000435",
+     "pointer_offset": "0x000000",
+     "original_bytes": 116,
+     "max_bytes": 116,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Ob die römischen Soldaten wohl Gaul während unserer Abwesenheit anagegriffen haben.                                ",
+     "translated": " Ob die römischen Soldaten wohl Gaul während unserer Abwesenheit anagegriffen haben.                                "
+    },
+    "11": {
+     "text_offset": "0x0004AA",
+     "pointer_offset": "0x000000",
+     "original_bytes": 102,
+     "max_bytes": 102,
+     "max_length": 32,
+     "terminator": true,
+     "original": " Die letzte Pflanze wird sorgsam in einem Schrein in der Nähe behütet.                                ",
+     "translated": " Die letzte Pflanze wird sorgsam in einem Schrein in der Nähe behütet.                                "
+    }
+   },
+   "tbl": "main_extract2.tbl",
+   "ins_tbl": "main_insert2.tbl"
+  },
+  "title_screen": {
+   "text_address": "0x001993",
+   "pointer_address": "0x000000",
+   "method": "tile_index_table",
+   "allocation_strategy": "in_place",
+   "note": "Línea \"AND THE SECRET MISSION\" de la pantalla de título: la rutina 0x194B lee 22 índices de tile correlativos en 0x001993 y los dibuja en la fila inferior. Los glifos son los tiles 0x1A0.. del bloque comprimido en 0x064000 (tile 0x100+n = fila n del bloque). 'L', 'Y' y 'Ó' reutilizan los tiles de 'D' (0xA2), 'H' (0xA4) y 'O' (0xAB), que el juego no usa en ningún otro texto; su dibujo no vive en este JSON: los glifos se extraen en subtitle.png y se reinsertan desde subtitle_mod.png. La tabla se edita in situ.",
+   "table_length": 22,
+   "tile_block": "0x064000",
+   "space_tile": 19,
+   "tiles": {
+    " ": 19,
+    "A": 160,
+    "N": 161,
+    "D": 162,
+    "T": 163,
+    "H": 164,
+    "E": 165,
+    "S": 166,
+    "C": 167,
+    "R": 168,
+    "M": 169,
+    "I": 170,
+    "O": 171,
+    "L": 162,
+    "Y": 164,
+    "Ó": 171
+   },
+   "messages": {
+    "0": {
+     "text_offset": "0x001993",
+     "pointer_offset": "0x000000",
+     "original_bytes": 22,
+     "max_bytes": 22,
+     "max_length": 22,
+     "terminator": false,
+     "original": "AND THE SECRET MISSION",
+     "translated": " Y LA MISIÓN SECRETA"
+    }
+   },
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "language_screen": {
+   "text_address": "0x068000",
+   "pointer_address": "0x000000",
+   "method": "tile_sheet",
+   "allocation_strategy": "in_place",
+   "note": "Gráficos de la pantalla de elección de idioma (banderas + 1P/2P) tal como están en VRAM: 389 tiles de 8x8 a 4 bpp en el bloque comprimido 0x068000 (VRAM 0x0000, tabla de carga 0x0C3F). extract_all escribe language.png como hoja de tiles de 16 por fila (1:1, 16 grises = índice*17) sin componer ni tocar la name table. insert_all recompone el bloque desde language_mod.png si existe y aborta si no cabe en sus 8717 bytes.",
+   "tile_block": "0x068000",
+   "tiles": 389,
+   "sheet_cols": 16,
+   "old_size": "0x220D",
+   "png": "language.png",
+   "mod_png": "language_mod.png",
+   "tilemap": {
+    "block": "0x062A8B",
+    "vram": "0x3800",
+    "table_off": "0x0C3F",
+    "pointer_address": "0x000C49",
+    "bank": 24,
+    "bank_base": "0x8000",
+    "rows": 24,
+    "cols": 32,
+    "old_size": "0x0323",
+    "note": "Name table de la pantalla: 24x32 celdas de 2 bytes (índice de tile + flags del VDP) en el bloque comprimido 0x062A8B, que la tabla de carga 0x0C3F copia a VRAM 0x3800. Cada celda se escribe 'TTT:FF': TTT = índice de tile de 9 bits (0x000-0x184; los 389 tiles están en language.png) y FF = byte de flags (0x02 = espejo horizontal, 0x04 = vertical, 0x08 = paleta 1, 0x10 = prioridad; el bit 0x01 es el noveno bit del tile y ya va dentro de TTT). insert_all recompone el bloque desde estas celdas; si el resultado no cabe en su sitio lo recoloca y actualiza la entrada de la tabla de carga (puntero 0x000C49).",
+    "cells": [
+     "011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 013:00 014:00 015:00 016:00 017:00 018:00 012:00 012:00 012:00 012:00 012:00 012:00 019:00 01A:00 010:00 010:00 010:00 01B:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 01C:00 01D:00 012:00 01E:00 01F:00 012:00 020:00 021:00 012:00 012:00 012:00 022:00 023:00 010:00 010:00 010:00 010:00 010:00 024:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 025:00 026:00 012:00 012:00 027:00 028:00 012:00 012:00 029:00 012:00 012:00 02A:00 02B:00 010:00 010:00 010:00 010:00 010:00 010:00 02C:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 02D:00 02E:00 02F:00 030:00 031:00 032:00 033:00 02D:00 02E:00 02F:00 030:00 038:00 039:00 012:00 02D:00 02E:00 02F:00 030:00 03A:00 03B:00 03C:00 03D:00 03E:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 03F:00 040:00 041:00 042:00 043:00 044:00 045:00 03F:00 040:00 041:00 042:00 048:00 049:00 012:00 03F:00 040:00 041:00 042:00 04B:00 04C:00 04D:00 04E:00 04F:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 02D:04 02E:04 02F:04 030:04 050:00 051:00 052:00 02D:04 02E:04 02F:04 030:04 053:00 054:00 055:00 02D:04 02E:04 02F:04 030:04 058:00 059:00 010:00 05A:00 05B:00 05C:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 05D:00 012:00 05E:00 05F:00 060:00 061:00 062:00 061:00 061:00 063:00 064:00 010:00 010:00 010:00 065:00 066:00 067:00 068:00 069:00 06A:00 06B:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 06C:00 06D:00 06E:00 06F:00 061:00 061:00 061:00 061:00 061:00 070:00 071:00 010:00 010:00 010:00 072:00 073:00 074:00 075:00 076:00 077:00 078:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 012:00 079:00 07A:00 07B:00 053:02 061:00 061:00 061:00 061:00 053:00 053:02 07C:00 010:00 010:00 07D:00 010:00 07E:00 061:00 061:00 07F:00 080:00 010:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 081:00 082:00 082:00 083:00 084:00 085:00 063:02 061:00 053:00 053:02 061:00 063:00 086:00 087:00 081:00 082:00 088:00 089:00 08A:00 08B:00 061:00 061:00 08C:00 08D:00 08E:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 090:00 091:00 092:00 093:00 08F:02 070:02 061:00 063:00 063:02 061:00 070:00 094:00 010:00 095:00 090:00 096:00 097:00 098:00 099:00 09A:00 061:00 061:00 09B:00 061:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 09C:00 09D:00 09E:00 09F:00 08F:02 0A0:00 061:00 070:00 070:02 0A1:00 0A2:00 0A3:00 010:00 0A4:00 0A5:00 0A6:00 0A7:00 0A8:00 0A9:00 0AA:00 0AB:00 0AC:00 0AD:00 0AE:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 0AF:00 0B0:00 0B1:00 0B2:00 08F:02 0B3:00 0B4:00 0B5:00 0B6:00 0B7:00 0B8:00 010:00 010:00 0B9:00 0BA:00 0BB:00 0BC:00 0BD:00 0BE:00 0BF:00 0C0:00 0C1:00 0C2:00 0C3:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 0C4:00 0C5:00 0C6:00 0C7:00 08F:02 0C8:00 0C9:00 0C9:02 0CA:00 010:00 010:00 010:00 010:00 0CB:00 0CC:00 0CD:00 0CE:00 0CF:00 0D0:00 0D1:00 0D2:00 061:00 061:00 061:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 0D3:00 0D4:00 0D5:00 0D6:00 08F:02 0D7:00 0D8:00 0D9:00 0DA:00 0DB:00 010:00 0DC:00 0DD:00 0DE:00 0DF:00 0E0:00 0E1:00 0E2:00 0E3:00 0E4:00 0E5:00 061:00 061:00 061:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 08F:00 0E6:00 0E7:00 0E8:00 0E9:00 08F:02 012:00 0EA:00 010:00 010:00 010:00 0EB:00 0EC:00 0ED:00 0EE:00 0EF:00 0F0:00 0F1:00 0F2:00 0F3:00 0F4:00 0F5:00 0F6:00 0F7:00 0F8:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 081:04 0F9:00 0FA:00 0FB:00 0FC:00 0FD:00 012:00 0FE:00 010:00 010:00 010:00 010:00 0FF:00 100:00 101:00 102:00 103:00 104:00 105:00 106:00 107:00 108:00 010:00 010:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 109:08 10A:08 10B:08 10C:08 012:00 012:00 10D:00 10E:00 010:00 010:00 010:00 010:00 10F:00 110:00 111:08 112:08 113:08 114:08 115:00 116:00 117:00 010:00 010:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 118:08 119:08 11A:08 11B:08 012:00 012:00 012:00 11C:00 010:00 010:00 010:00 010:00 010:00 11D:00 11E:08 11F:08 120:08 121:08 122:00 123:00 124:00 010:00 125:00 126:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 127:00 128:00 129:00 12A:00 012:00 012:00 012:00 012:00 12B:00 010:00 010:00 010:00 010:00 010:00 010:00 11D:06 12C:00 12D:00 12E:00 12F:00 130:00 010:00 010:00 131:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 132:00 133:00 134:00 012:00 012:00 012:00 012:00 012:00 135:00 136:00 010:00 010:00 010:00 010:00 010:00 010:00 137:00 138:00 139:00 13A:00 010:00 13B:00 13C:00 010:00 010:00 011:00",
+     "011:00 012:00 012:00 012:00 012:00 012:00 012:00 13D:00 13E:00 012:00 012:00 012:00 012:00 012:00 13F:00 140:00 010:00 010:00 010:00 010:00 010:00 141:00 010:00 010:00 142:00 143:00 144:00 010:00 010:00 010:00 010:00 011:00",
+     "011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00 011:00"
+    ]
+   },
+   "messages": {},
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "title_press_start": {
+   "text_address": "0x062E57",
+   "pointer_address": "0x000000",
+   "method": "strip_text_row",
+   "allocation_strategy": "in_place",
+   "note": "Línea PRESS START BUTTON del título: 18 celdas (columnas 7-24 de la fila de pantalla 12) dentro de la imagen de tiras del bloque 0x062E57, que la rutina 0x2C7E pinta con los 14 registros de 0x19EC (banco, destino, celdas, filas, origen). Cada celda es un índice de tile del bloque 0x064000. La traducción se centra en las 18 celdas y el bloque se recomprime en su sitio (le sobran 2 bytes al original). Los glifos se editan aparte, en font_title_mod.png. El tile 0x8B se redibuja como 'L'; al reextraer la fila se etiqueta como 'B' porque el mapa es el original.",
+   "row": 9,
+   "col0": 7,
+   "cells": 18,
+   "strips": [
+    [
+     30744,
+     4,
+     52992
+    ],
+    [
+     30752,
+     4,
+     54832
+    ],
+    [
+     30736,
+     6,
+     53152
+    ],
+    [
+     30756,
+     6,
+     54992
+    ],
+    [
+     30728,
+     8,
+     53392
+    ],
+    [
+     30760,
+     8,
+     55232
+    ],
+    [
+     30720,
+     10,
+     53712
+    ],
+    [
+     30764,
+     10,
+     55552
+    ],
+    [
+     30720,
+     8,
+     54112
+    ],
+    [
+     30768,
+     8,
+     55952
+    ],
+    [
+     30720,
+     6,
+     54432
+    ],
+    [
+     30772,
+     6,
+     56272
+    ],
+    [
+     30720,
+     4,
+     54672
+    ],
+    [
+     30776,
+     4,
+     56512
+    ]
+   ],
+   "tiles": {
+    " ": 19,
+    "P": 99,
+    "R": 81,
+    "E": 82,
+    "S": 45,
+    "T": 31,
+    "A": 32,
+    "B": 139,
+    "U": 150,
+    "O": 158,
+    "N": 159,
+    "L": 139
+   },
+   "old_size": "0x0C85",
+   "messages": {
+    "0": {
+     "text_offset": "0x062E57",
+     "pointer_offset": "0x000000",
+     "original_bytes": 18,
+     "max_bytes": 18,
+     "max_length": 18,
+     "terminator": false,
+     "original": "PRESS START BUTTON",
+     "translated": "PULSA START"
+    }
+   },
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "title_font": {
+   "text_address": "0x064000",
+   "pointer_address": "0x000000",
+   "method": "font_sheet",
+   "allocation_strategy": "in_place",
+   "note": "Fuente de la línea PRESS START BUTTON: 11 glifos de 8x8 a 4 bpp que son filas del bloque comprimido 0x064000 (tile n = fila n). Se vuelcan en font_title.png (hoja de 8 por fila, 1:1, 16 grises = índice*17) y se reinsertan desde font_title_mod.png editando sólo literales del bloque, así que el tamaño no cambia. La 'L' se dibuja sobre el tile 0x8B (la 'B', que la línea traducida ya no usa).",
+   "tile_block": "0x064000",
+   "cols": 8,
+   "glyphs": [
+    "0x13",
+    "0x1F",
+    "0x20",
+    "0x2D",
+    "0x51",
+    "0x52",
+    "0x63",
+    "0x8B",
+    "0x96",
+    "0x9E",
+    "0x9F"
+   ],
+   "png": "font_title.png",
+   "mod_png": "font_title_mod.png",
+   "messages": {},
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "subtitle_font": {
+   "text_address": "0x064000",
+   "pointer_address": "0x000000",
+   "method": "font_sheet",
+   "allocation_strategy": "in_place",
+   "note": "Fuente de la línea 'AND THE SECRET MISSION' del título: los 12 glifos (0xA0 0xA1 0xA2 0xA3 0xA4 0xA5 0xA6 0xA7 0xA8 0xA9 0xAA 0xAB, sin el tile de espacio) son filas del bloque comprimido 0x064000 (tile n = fila n). Se vuelcan en subtitle.png (hoja de 6 por fila, 1:1, 16 grises = índice*17) y se reinsertan desde subtitle_mod.png editando sólo literales del bloque, así que el tamaño no cambia. 'L', 'Y' y 'Ó' reutilizan los tiles de 'D' (0xA2), 'H' (0xA4) y 'O' (0xAB): su dibujo se hace en el PNG, no en el JSON.",
+   "tile_block": "0x064000",
+   "cols": 6,
+   "glyphs": [
+    "0xA0",
+    "0xA1",
+    "0xA2",
+    "0xA3",
+    "0xA4",
+    "0xA5",
+    "0xA6",
+    "0xA7",
+    "0xA8",
+    "0xA9",
+    "0xAA",
+    "0xAB"
+   ],
+   "png": "subtitle.png",
+   "mod_png": "subtitle_mod.png",
+   "messages": {},
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "status_screen": {
+   "text_address": "0x02842D",
+   "pointer_address": "0x000000",
+   "method": "status_tilemap",
+   "allocation_strategy": "in_place",
+   "note": "Barra de estado: la pantalla copia a VRAM dos filas de 32 celdas (tile, atributo) desde 0x02842D. Las etiquetas son índices de tile de la fuente propia del marcador, mapeados con status_extract.tbl: 'LIFE' en la fila 0, columnas 6-9, y 'SCORE' en la fila 0, columnas 14-18. Se escriben in situ (mismo número de celdas), sin tocar los atributos ni los dígitos.",
+   "rows": 2,
+   "cols": 32,
+   "tbl": "status_extract.tbl",
+   "ins_tbl": "status_insert.tbl",
+   "messages": {
+    "0": {
+     "text_offset": "0x028439",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "terminator": false,
+     "row": 0,
+     "col": 6,
+     "cells": 4,
+     "original": "LIFE",
+     "translated": "VIDA"
+    },
+    "1": {
+     "text_offset": "0x028449",
+     "pointer_offset": "0x000000",
+     "original_bytes": 5,
+     "max_bytes": 5,
+     "max_length": 5,
+     "terminator": false,
+     "row": 0,
+     "col": 14,
+     "cells": 5,
+     "original": "SCORE",
+     "translated": "MARCA"
+    }
+   }
+  },
+  "status_font": {
+   "text_address": "0x028106",
+   "pointer_address": "0x000000",
+   "method": "status_font_sheet",
+   "allocation_strategy": "in_place",
+   "note": "Fuente de la barra de estado: 18 glifos de 8x8 a 1 bpp en 0x028106-0x0281C5 (dígitos 0-9 = tiles 0xA4-0xAD, letras L,I,F,E,S,C,O,R = tiles 0xAE-0xB5). Cada glifo guarda sólo sus filas no vacías (máscara de filas); la 'I' tiene la fila 2 sin almacenar. Se vuelcan en status.png (hoja de 6 por fila, 1:1, 16 grises = índice*17, con el color que usa el juego: 1 en los dígitos y 4 en las letras) y se reinsertan desde status_mod.png escribiendo esas mismas filas, así que el tamaño no cambia.",
+   "cols": 6,
+   "png": "status.png",
+   "mod_png": "status_mod.png",
+   "glyphs": [
+    {
+     "tile": "0xA4",
+     "offset": "0x028106",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C666666663C00"
+    },
+    {
+     "tile": "0xA5",
+     "offset": "0x028110",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "0018381818181800"
+    },
+    {
+     "tile": "0xA6",
+     "offset": "0x02811A",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C66063C607E00"
+    },
+    {
+     "tile": "0xA7",
+     "offset": "0x028124",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C660C06663C00"
+    },
+    {
+     "tile": "0xA8",
+     "offset": "0x02812E",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "000C1C2C6C7E0C00"
+    },
+    {
+     "tile": "0xA9",
+     "offset": "0x028138",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "007E607C06663C00"
+    },
+    {
+     "tile": "0xAA",
+     "offset": "0x028142",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C607C66663C00"
+    },
+    {
+     "tile": "0xAB",
+     "offset": "0x02814C",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "007E060C18181800"
+    },
+    {
+     "tile": "0xAC",
+     "offset": "0x028156",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C663C66663C00"
+    },
+    {
+     "tile": "0xAD",
+     "offset": "0x028160",
+     "rows": "0x7E",
+     "color": 1,
+     "art": "003C66663E063C00"
+    },
+    {
+     "tile": "0xAE",
+     "offset": "0x02816A",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "404040404040CEFE"
+    },
+    {
+     "tile": "0xAF",
+     "offset": "0x028176",
+     "rows": "0xDF",
+     "color": 4,
+     "art": "3C3C001818101010"
+    },
+    {
+     "tile": "0xB0",
+     "offset": "0x028181",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "1EFEC0DCFC808080"
+    },
+    {
+     "tile": "0xB1",
+     "offset": "0x02818D",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "1EFEC0DCFC808EFE"
+    },
+    {
+     "tile": "0xB2",
+     "offset": "0x028199",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "7CE6C0701C064E3C"
+    },
+    {
+     "tile": "0xB3",
+     "offset": "0x0281A5",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "1C3E428080C2FC78"
+    },
+    {
+     "tile": "0xB4",
+     "offset": "0x0281B1",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "1C3E468282C4F870"
+    },
+    {
+     "tile": "0xB5",
+     "offset": "0x0281BD",
+     "rows": "0xFF",
+     "color": 4,
+     "art": "FCFE4644785C4E46"
+    }
+   ],
+   "messages": {},
+   "tbl": "status_extract.tbl",
+   "ins_tbl": "status_insert.tbl"
+  },
+  "bonus_screen": {
+   "text_address": "0x017EC8",
+   "pointer_address": "0x000000",
+   "method": "font_byte_text",
+   "allocation_strategy": "in_situ",
+   "encoding": "tile_base_0x31",
+   "tile_base": "0x31",
+   "blank_byte": "0x00",
+   "note": "Pantalla de bono: cadenas en 0x17EC8-0x17F43 como índices de tile de la fuente principal; la lista de carga 0x1421 la copia a VRAM 0x0620 (tile 0x31), de modo que tile = 0x31 + código de la tabla principal y 0x00 es celda vacía. El pool completo (0x17ECA-0x17FFF, 310 bytes) se usa como arena: todos los blobs con registro (textos, cifras e iconos) se empaquetan secuencialmente desde 0x17ECA y se reapunta su registro de 8 bytes; el resto se rellena con 0xFF. Las cifras sin registro propio viven dentro del blob de su icono. En los mensajes con registro se pueden editar `vram` (posición), `length` (tiles por fila) y `rows`; el puntero, el relleno y el empaquetado se calculan solos. Cadenas: 10.",
+   "messages": {
+    "0": {
+     "text_offset": "0x017ECA",
+     "pointer_offset": "0x000000",
+     "original_bytes": 5,
+     "max_bytes": 5,
+     "max_length": 5,
+     "cells": 5,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "SCORE",
+     "translated": "MARCA",
+     "record": "0x01444",
+     "vram": "0x3852",
+     "rows": 1,
+     "length": 13
+    },
+    "1": {
+     "text_offset": "0x017ED7",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "TIME",
+     "translated": "TIEMPO",
+     "record": "0x0144C",
+     "vram": "0x38CC",
+     "rows": 1,
+     "length": 4
+    },
+    "2": {
+     "text_offset": "0x017EDB",
+     "pointer_offset": "0x000000",
+     "original_bytes": 7,
+     "max_bytes": 7,
+     "max_length": 7,
+     "cells": 7,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "PERFECT",
+     "translated": "XPERFECTO",
+     "record": "0x01484",
+     "vram": "0x3D12",
+     "rows": 1,
+     "length": 8
+    },
+    "3": {
+     "text_offset": "0x017EE3",
+     "pointer_offset": "0x000000",
+     "original_bytes": 5,
+     "max_bytes": 5,
+     "max_length": 5,
+     "cells": 5,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "BONUS",
+     "translated": "BONOS",
+     "record": "0x0147C",
+     "vram": "0x3D92",
+     "rows": 1,
+     "length": 11
+    },
+    "4": {
+     "text_offset": "0x017EEA",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "5000",
+     "translated": "5000"
+    },
+    "5": {
+     "text_offset": "0x017EF7",
+     "pointer_offset": "0x000000",
+     "original_bytes": 3,
+     "max_bytes": 3,
+     "max_length": 3,
+     "cells": 3,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "50P",
+     "translated": "50P"
+    },
+    "6": {
+     "text_offset": "0x017F02",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "100P",
+     "translated": "100P"
+    },
+    "7": {
+     "text_offset": "0x017F0E",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "200P",
+     "translated": "200P"
+    },
+    "8": {
+     "text_offset": "0x017F1A",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "300P",
+     "translated": "300P"
+    },
+    "9": {
+     "text_offset": "0x017F26",
+     "pointer_offset": "0x000000",
+     "original_bytes": 4,
+     "max_bytes": 4,
+     "max_length": 4,
+     "cells": 4,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "500P",
+     "translated": "500P"
+    }
+   },
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  },
+  "game_over_screen": {
+   "text_address": "0x017F44",
+   "pointer_address": "0x000000",
+   "method": "font_byte_text",
+   "allocation_strategy": "in_situ",
+   "encoding": "glyph_plus_one",
+   "tile_base": "0x01",
+   "blank_byte": "0x01",
+   "note": "Pantalla de fin de partida: cadenas en 0x17F44-0x17FA8 con código = glifo + 1 (espacio 0x01, 0x00 = fin). Las tres líneas de puntuación son campos de 21 bytes que terminan en el dígito plantilla '0', que se conserva; la etiqueta puede ocupar hasta 20. Se rellena con 0x01 (espacio). El pool completo (0x17ECA-0x17FFF, 310 bytes) se usa como arena: todos los blobs con registro (textos, cifras e iconos) se empaquetan secuencialmente desde 0x17ECA y se reapunta su registro; el resto se rellena con 0xFF. Para CONTINUE?/RESTART? se parchean ld hl y el operando de ld b. En los mensajes con registro se pueden editar `vram` (posición), `length` (tiles por fila) y `rows`; el puntero, el relleno y el empaquetado se calculan solos. Cadenas: 7.",
+   "messages": {
+    "0": {
+     "text_offset": "0x017F44",
+     "pointer_offset": "0x000000",
+     "original_bytes": 10,
+     "max_bytes": 10,
+     "max_length": 10,
+     "cells": 10,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "GAME  OVER",
+     "translated": "FIN DEL JUEGO",
+     "record": "0x015D6",
+     "vram": "0x3892",
+     "rows": 1,
+     "length": 10
+    },
+    "1": {
+     "text_offset": "0x017F4E",
+     "pointer_offset": "0x000000",
+     "original_bytes": 8,
+     "max_bytes": 20,
+     "max_length": 20,
+     "cells": 21,
+     "tail_bytes": 1,
+     "terminator": false,
+     "original": "HI-SCORE",
+     "translated": "MEJOR",
+     "record": "0x015DE",
+     "vram": "0x390A",
+     "rows": 1,
+     "length": 21
+    },
+    "2": {
+     "text_offset": "0x017F63",
+     "pointer_offset": "0x000000",
+     "original_bytes": 8,
+     "max_bytes": 20,
+     "max_length": 20,
+     "cells": 21,
+     "tail_bytes": 1,
+     "terminator": false,
+     "original": "1P-SCORE",
+     "translated": "MARCA-1J",
+     "record": "0x015E6",
+     "vram": "0x398A",
+     "rows": 1,
+     "length": 21
+    },
+    "3": {
+     "text_offset": "0x017F78",
+     "pointer_offset": "0x000000",
+     "original_bytes": 8,
+     "max_bytes": 20,
+     "max_length": 20,
+     "cells": 21,
+     "tail_bytes": 1,
+     "terminator": false,
+     "original": "2P-SCORE",
+     "translated": "MARCA-2J",
+     "record": "0x015EE",
+     "vram": "0x3A0A",
+     "rows": 1,
+     "length": 21
+    },
+    "4": {
+     "text_offset": "0x017F8D",
+     "pointer_offset": "0x000000",
+     "original_bytes": 9,
+     "max_bytes": 9,
+     "max_length": 9,
+     "cells": 9,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "CONTINUE?",
+     "translated": "CONTINUAR",
+     "record": "0x015F6",
+     "vram": "0x3B0A",
+     "rows": 1,
+     "length": 9
+    },
+    "5": {
+     "text_offset": "0x017F96",
+     "pointer_offset": "0x000000",
+     "original_bytes": 8,
+     "max_bytes": 8,
+     "max_length": 8,
+     "cells": 8,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "RESTART?",
+     "translated": "REINICIAR",
+     "record": "0x015FE",
+     "vram": "0x3B26",
+     "rows": 1,
+     "length": 8
+    },
+    "6": {
+     "text_offset": "0x017F9E",
+     "pointer_offset": "0x000000",
+     "original_bytes": 11,
+     "max_bytes": 11,
+     "max_length": 11,
+     "cells": 11,
+     "tail_bytes": 0,
+     "terminator": false,
+     "original": "BONUS STAGE",
+     "translated": "NIVEL BONOS",
+     "record": "0x014E4",
+     "vram": "0x3A54",
+     "rows": 1,
+     "length": 11
+    }
+   },
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl",
+   "char_map": {
+    "?": "0x28"
+   }
+  },
+  "credits_roll": {
+   "text_address": "0x00D000",
+   "pointer_address": "0x000000",
+   "method": "credits_roll",
+   "allocation_strategy": "free_space",
+   "note": "Roll de créditos final: 10 filas de 32 tiles (0xA5 = espacio, 0xA6 = O, 0xA7..0xB4 = A..N, 0xB5..0xBF = P..Z). El inglés se extrae de work/ram_c000.bin (0xD000) porque el juego lo descomprime en RAM. insert_all lo escribe en 0x43220 (banco 16, CPU 0x7220) y una cueva en 0x003B copia el bloque a 0xD000 conservando 0x5D76; la llamada 0x0CEC y la rutina 0x1B58 se conservan.",
+   "rows": 10,
+   "row_bytes": 32,
+   "messages": {
+    "0": {
+     "text_offset": "0x00D000",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "STAFF                           ",
+     "translated": "EQUIPO                          "
+    },
+    "1": {
+     "text_offset": "0x00D020",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "ARTIST      KYUZOU  TAMUN  CHOKO",
+     "translated": "ARTISTA      KYUZOU  TAMUN  CHOK"
+    },
+    "2": {
+     "text_offset": "0x00D040",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "  U D K      PROGRAM      MILK T",
+     "translated": "O  U D K      PROGRAMA      MILK"
+    },
+    "3": {
+     "text_offset": "0x00D060",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "EA  ATSU      SOUND      FUNKY K",
+     "translated": " TEA  ATSU      SONIDO      FUNK"
+    },
+    "4": {
+     "text_offset": "0x00D080",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": " H      GAME DESIGN      KEN A  ",
+     "translated": "Y K H      DISEWO      KEN A  TA"
+    },
+    "5": {
+     "text_offset": "0x00D0A0",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "TAIDAI  K DASH      DIRECTOR    ",
+     "translated": "IDAI  K DASH      DIRECTOR      "
+    },
+    "6": {
+     "text_offset": "0x00D0C0",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "  ASOHY  HASE  HIDE      SPECIAL",
+     "translated": "ASOHY  HASE  HIDE      GRACIAS E"
+    },
+    "7": {
+     "text_offset": "0x00D0E0",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": " THANKS TO      TAKU  TOMOZOU  M",
+     "translated": "SPECIALES A      TAKU  TOMOZOU  "
+    },
+    "8": {
+     "text_offset": "0x00D100",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "ICHAEL  KIA                     ",
+     "translated": "MICHAEL  KIA                    "
+    },
+    "9": {
+     "text_offset": "0x00D120",
+     "pointer_offset": "0x000000",
+     "original_bytes": 32,
+     "max_bytes": 32,
+     "max_length": 32,
+     "terminator": false,
+     "original": "            PRESENTED BY SEGA   ",
+     "translated": "          PRESENTADO POR SEGA   "
+    }
+   }
+  },
+  "credits_font": {
+   "text_address": "0x033CFA",
+   "pointer_address": "0x000D10",
+   "method": "credits_font",
+   "allocation_strategy": "in_place",
+   "note": "Fuente real del roll: bloque comprimido 0x033CFA (36 filas de 32 bytes), tiles 0x09-0x23 = códigos 0xA5-0xBF (espacio, O, A-N, P-Z). Los 26 glifos A-Z se vuelcan en credits.png (13 por fila, 4bpp interleaved, 1:1); el bloque admite 16 niveles de paleta y los glifos originales usan 2 (q1/q2). insert_all vuelve a comprimir el bloque completo y sólo cambia las celdas distintas de credits_mod.png.",
+   "bank": 12,
+   "bank_base": "0x8000",
+   "old_size": "0x26A",
+   "tile_base": 9,
+   "first_code": "0xA5",
+   "last_code": "0xBF",
+   "cols": 13,
+   "glyphs": [
+    "0xA7",
+    "0xA8",
+    "0xA9",
+    "0xAA",
+    "0xAB",
+    "0xAC",
+    "0xAD",
+    "0xAE",
+    "0xAF",
+    "0xB0",
+    "0xB1",
+    "0xB2",
+    "0xB3",
+    "0xB4",
+    "0xA6",
+    "0xB5",
+    "0xB6",
+    "0xB7",
+    "0xB8",
+    "0xB9",
+    "0xBA",
+    "0xBB",
+    "0xBC",
+    "0xBD",
+    "0xBE",
+    "0xBF"
+   ],
+   "png": "credits.png",
+   "mod_png": "credits_mod.png",
+   "messages": {},
+   "tbl": "main_extract.tbl",
+   "ins_tbl": "main_insert.tbl"
+  }
+ }
+}

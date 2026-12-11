@@ -1,0 +1,22 @@
+; status_extract.tbl - barra de estado (tile de VRAM -> caracter)
+; Formato: HH=caracter
+; Los glifos del marcador son 18 tiles de 8x8: los digitos 0-9 (0xA4-0xAD) y
+; las letras L,I,F,E,S,C,O,R (0xAE-0xB5). No se usan para nada mas.
+A4=0
+A5=1
+A6=2
+A7=3
+A8=4
+A9=5
+AA=6
+AB=7
+AC=8
+AD=9
+AE=L
+AF=I
+B0=F
+B1=E
+B2=S
+B3=C
+B4=O
+B5=R

@@ -1,0 +1,19 @@
+; press_start.tbl - PRESS START BUTTON (Game Gear)
+; Mapa byte=tile de font_title.png -> carácter.
+; La hoja tiene 11 celdas, en el orden P R E S S T A B U O N.
+; 0x88 y 0x89 son las dos S de la hoja; la cadena usa ambas.
+; font_title_mod.png convierte el tile 0x8F de N en L para «PULSA START».
+; En la name table del título se usan los mismos bytes con +0x100.
+05= 
+85=P
+86=R
+87=E
+88=S
+89=S
+8A=T
+8B=A
+8C=B
+8D=U
+8E=O
+8F=N
+8F=L

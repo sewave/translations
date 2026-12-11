@@ -1,0 +1,19 @@
+; subtitle_screen.tbl - tiles de la name table del subtítulo (Game Gear)
+; Cadena de 22 celdas en 0x001A76: AND THE SECRET MISSION.
+; Los tiles 0x90-0x9B son los glifos; 0x13 es el espacio.
+90=A
+91=N
+92=L
+92=D
+93=T
+94=Y
+94=H
+95=E
+96=S
+97=C
+98=R
+99=M
+9A=I
+9B=Ó
+9B=O
+13= 

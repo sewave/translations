@@ -1,0 +1,64 @@
+# Batman - The Animated Series (Game Boy) - tabla de insercion
+# Formato: HH=texto. Un mismo byte puede repetirse: la primera linea define
+# como se decodifica ese byte y las siguientes son alias de entrada
+# (p. ej. las vocales acentuadas se insertan como la vocal base porque la
+# fuente del juego no tiene glifos acentuados).
+# Los bytes no listados se insertan con la sintaxis [HH].
+00= 
+01=0
+02=1
+03=2
+04=3
+05=4
+06=5
+07=6
+08=7
+09=8
+0A=9
+0B=Ñ
+0B='
+0C=“
+0D=”
+0E=¿
+0F=:
+10=A
+10=Á
+11=B
+12=C
+13=D
+14=E
+14=É
+15=F
+16=G
+17=H
+18=I
+18=Í
+19=J
+1A=K
+1B=L
+1C=M
+1D=N
+1E=O
+1E=Ó
+1F=P
+20=Q
+21=R
+22=S
+23=T
+24=U
+24=Ú
+24=Ü
+25=V
+26=W
+27=X
+28=Y
+29=Z
+2A=©
+2B=.
+2C=,
+2D=¡
+2D=&
+2E=?
+2F=!
+30=-
+3C=<nl>

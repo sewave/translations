@@ -23,17 +23,17 @@ harán daño.´==
 `Volveré a casa cuando=$
 te lleve ante la=
 justicia.´==
-`JA JA. Vale, hasta=
+`JA JA. Vale, hasta te=
 ayudaré. Ve al planeta=
 SandDune. Hay una=
-cápsula escudo de volteo=
-esperándote.´\ ~FF~#209
+cápsula escudo abatible=
+esperándote.´~FF~#209
 ;0001541B{`WHAT'S WRONG WITH ME?=EVERY TIME I GET HURT,=IT FEELS LIKE SOMETHING=IS CRAWLING AROUND=INSIDE ME.´~FF~}#104#101
 `¿Qué me ocurre?=
 Cada vez que recibo=
 daño, parece como si=
 algo se arrastrara=
-dentro de mi.´\        ~FF~#101
+dentro de mí.´\        ~FF~#101
 ;00015480{`DOES IT HURT YET, KEN?=DON'T YOU KNOW WHAT'S=HAPPENING TO YOU YET?=JOIN ME AND I WILL=RELIEVE YOUR PAIN.´~FF~}#110#107
 `¿Te duele ya, Ken?=
 ¿Aún no sabes lo que te=
@@ -41,13 +41,13 @@ está sucediendo?=
 Únete a mi y aliviaré tu=
 dolor.´\            ~FF~#107
 ;000154EB{`WELCOME KEN.´==`TROY?!´==`OF COURSE. WHO ELSE=$COULD CONTROL THE=CYBOPLASM. I CAN CAUSE=PAIN IN ALL MY VICTIMS,=JUST AS I'VE BEEN=CAUSING PAIN IN YOU.´~FF~}#156#153
-`Bienvenido Ken.´==
+`Bienvenido, Ken.´==
 ¡¿`Troy?!´==
 `Claro. Quién más podría=$
 controlar el Ciboplasma.=
 Puedo causar dolor a mis=
 víctimas, como lo estuve=
-haciendo contigo.´\ ~FF~#153
+haciendo contigo.´\~FF~#153
 ;00015584{`WHAT DO YOU MEAN? I'M=INFECTED?`~FF~}#037#034
 `¿Qué quieres decir?=
 ¿Infectado?`~FF~#034
@@ -65,22 +65,22 @@ de tu mente.´\             ~FF~#073
 galaxia usando tus=
 descubrimientos para el=
 bien. Debes hacerte=
-malvado. Únete a mi Ken.=$
+malvado. Únete a mi,Ken.=$
 Gobernaremos juntos.´~FF~#135
 ;000156B5{`NEVER!´~FF~}#012#009
 `¡NO!´\ ~FF~#009
 ;000156BE{`IT STOPS HERE.´==^`KEN! KEN! COME BACK TO=EARTH IMMEDIATELY. THE=CYBOPLASM INFESTATION=$HAS BECOME EPIDEMIC. WE=NEED YOUR HELP.´==^`....´~FF~}#142#139
-`Acaba aquí.´==^
+`Termina aquí.´==^
 `¡Ken! Vuelve a la=
-tierra de inmediato. La=
-infestación Ciboplásmica=$
+Tierra de inmediato. La=
+infestación ciboplásmica=$
 se volvió epidémica.=
 Necesitamos tu ayuda.´==^
-`...´\ ~FF~#139
+`...´~FF~#139
 |1155
 @00015749-00015BD6-FF
 ;00015749{`KEN? COME IN KEN.´~FF~}#023#020
-`¿Ken? Vamos Ken.´\~FF~#020
+`¿Ken? Responde.´\ ~FF~#020
 ;0001575D{`I READ YOU. I'M ON MY=WAY.´~FF~}#032#029
 `Te leo.=
 Estoy de camino.´\ ~FF~#029
@@ -100,7 +100,7 @@ abrirá automáticamente.´\    ~FF~#271
 ;00015889{THE FRONTIER. THEN HIS=PARTNER TROY WAS KILLED.=SOMEONE BROKE INTO THEIR=LAB, STOLE THEIR=INVENTION, AND LEFT TROY=AS A PILE OF JELLY ON=THE FLOOR. IT S BEEN 25='DYEARS SINCE KEN WAS KING=OF THE STREET FIGHTER=CIRCUIT, BUT THAT S='HNOTHING SOME GOOD=BIONICS CAN T FIX.='B=FORTUNATELY, THE=KILLER S PATH IS PRETTY='6EASY TO TRACE. EVERY=FRONTIER WORLD THE=KILLER VISITED BECAME=QUICKLY INFESTED BY TROY=AND KEN S REMARKABLE='7CYBOPLASM. IN SMALL=DOSES, IT CAN GIVE=PEOPLE THE EXTRA=STRENGTH THEY NEED TO=REMAIN ALIVE. IN LARGE=DOSES, IT COMES ALIVE=AND TAKES OVER THE BODY=AND MIND OF ITS HOST,=TURNING THEM INTO=VIOLENT, MINDLESS=SUPERMEN OR, IN SOME=CASES, SUPERALIENS.=ONLY THE SKILLS OF A=STREET FIGHTER CAN PASS=THIS GAUNTLET AND=DESTROY THE EVIL FIEND=RESPONSIBLE. AND KEN=WILL AVENGE HIS FRIEND S='MDEATH IF IT IS THE LAST=THING HE DOES.==~FF~}#849#846
 la frontera. Entonces=
 asesinaron a su=
-compañero Troy. alguien=
+compañero Troy. Alguien=
 entró en su lab, robó su=
 invento, y dejó a Troy=
 como una pila de=
@@ -108,7 +108,7 @@ gelatina en el suelo.=
 Han pasado 25 años desde=
 que Ken fue rey del=
 circuito Street Fighter,=
-Pero no es nada que algo=
+pero no es nada que algo=
 de buena biónica no=
 arregle. Por fortuna, el=
 camino del asesino es=
@@ -144,7 +144,7 @@ lo último que haga.==\ ~FF~#846
 © CAPCOM U.S.A.,INC. ~4A~B
 LICENCIA DE ~64~O
 NINTENDO DE AMÉRICA INC.Y~78~2AV ~A6~J
- UN POCO  DE TRAMA 
+UN POCO DE HISTORIA
  ~49~F
 STREET  FIGHTER .42010 ~C9~F
 LA PELEA  FINAL~27~~A4~M

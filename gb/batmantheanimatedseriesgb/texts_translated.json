@@ -1,0 +1,1405 @@
+{
+  "schema": 1,
+  "comment": "Batman: The Animated Series (Game Boy, Konami 1993) - textos extraidos. Estrategia por bloque: el stream completo se reconstruye y se escribe en su zona original si el total cabe (in_place); en caso contrario se reubica en el pool de espacio libre y se actualizan las referencias de codigo. Los bytes de control se representan como [HH] y los saltos de linea como <nl>. Traduccion al espanol de Espana (castellano).",
+  "hud": {
+    "comment": "Elige los glifos del HUD. 'glyphs' asigna caracter -> tile de la pagina 0x9000. Si el glifo no existe en el HUD, anade 'src' para copiarlo. 'label' y 'music_*' usan esos caracteres y se rellenan con espacios hasta 5. 'fill' = blank|font rellena los huecos hasta el ultimo tile cargado.",
+    "fill": "blank",
+    "glyphs": {
+      " ": "0x00",
+      "L": "0x0B",
+      "I": "0x0C",
+      "F": "0x0D",
+      "E": "0x0E",
+      ":": "0x0F",
+      "M": "0x12",
+      "-": "0x10",
+	  "O": {"tile": "0x01", "src": {"from": "font", "char": "0"}},
+      "V": {"tile": "0x0B", "src": {"from": "font", "char": "V"}},
+      "I": {"tile": "0x0C", "src": {"from": "font", "char": "I"}},
+      "D": {"tile": "0x0D", "src": {"from": "font", "char": "D"}},
+      "A": {"tile": "0x0E", "src": {"from": "font", "char": "A"}}
+    },
+    "label": "VIDA:",
+    "music_off": " M:--",
+    "music_on": " M:  "
+  },
+  "blocks": {
+    "credits": {
+      "text_address": "0x008849",
+      "pointer_address": "0x008849",
+      "method": "credits_stream",
+      "allocation_strategy": "free_space_pool",
+      "note": "Creditos finales. Stream de lineas: los comandos 0x81/0x84/0x85/0x8D preceden a cada linea y van seguidos de sus parametros; 0x3C es el salto de linea y la secuencia acaba en 0x88 0xFF. No existe tabla de punteros: el bloque se reconstruye entero y solo importa el tamano total.",
+      "messages": {
+        "0": {
+          "text_offset": "0x008849",
+          "pointer_offset": "0x008849",
+          "original_bytes": 19,
+          "max_bytes": 19,
+          "max_length": 18,
+          "original": "[02]PLANNING DIRECTOR<nl>",
+          "translated": "[02]DIR. PLANIFICACIÓN<nl>"
+        },
+        "1": {
+          "text_offset": "0x00885C",
+          "pointer_offset": "0x00885C",
+          "original_bytes": 19,
+          "max_bytes": 19,
+          "max_length": 18,
+          "original": "[81][3B][03]KAZUTOMO TERADA<nl>",
+          "translated": "[81][3B][03]KAZUTOMO TERADA<nl>"
+        },
+        "2": {
+          "text_offset": "0x00886F",
+          "pointer_offset": "0x00886F",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 9,
+          "original": "[85][07]PROGRAM<nl>",
+          "translated": "[85][07]PROGRAMA<nl>"
+        },
+        "3": {
+          "text_offset": "0x008879",
+          "pointer_offset": "0x008879",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 15,
+          "original": "[81][3B][05]TAMOTSU GOTO<nl>",
+          "translated": "[81][3B][05]TAMOTSU GOTO<nl>"
+        },
+        "4": {
+          "text_offset": "0x008889",
+          "pointer_offset": "0x008889",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 16,
+          "original": "[84][04]GRAPHIC DESIGN<nl>",
+          "translated": "[84][04]DISEÑO GRÁFICO<nl>"
+        },
+        "5": {
+          "text_offset": "0x00889A",
+          "pointer_offset": "0x00889A",
+          "original_bytes": 19,
+          "max_bytes": 19,
+          "max_length": 18,
+          "original": "[81][3B][03]KAZUTOMO TERADA<nl>",
+          "translated": "[81][3B][03]KAZUTOMO TERADA<nl>"
+        },
+        "6": {
+          "text_offset": "0x0088AD",
+          "pointer_offset": "0x0088AD",
+          "original_bytes": 23,
+          "max_bytes": 23,
+          "max_length": 22,
+          "original": "[84][01]SOUND PROGRAM&EFFECT<nl>",
+          "translated": "[84][02]PROGRAMA Y SONIDO<nl>"
+        },
+        "7": {
+          "text_offset": "0x0088C4",
+          "pointer_offset": "0x0088C4",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 20,
+          "original": "[81][3B][02]AKIHIRO JYUICHIYA<nl>",
+          "translated": "[81][3B][02]AKIHIRO JYUICHIYA<nl>"
+        },
+        "8": {
+          "text_offset": "0x0088D9",
+          "pointer_offset": "0x0088D9",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 19,
+          "original": "[81][3B][03]TAKASHI TATEISHI<nl>",
+          "translated": "[81][3B][03]TAKASHI TATEISHI<nl>"
+        },
+        "9": {
+          "text_offset": "0x0088ED",
+          "pointer_offset": "0x0088ED",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 16,
+          "original": "[84][04]MUSIC COMPOSER<nl>",
+          "translated": "[84][06]COMPOSITOR<nl>"
+        },
+        "10": {
+          "text_offset": "0x0088FE",
+          "pointer_offset": "0x0088FE",
+          "original_bytes": 22,
+          "max_bytes": 22,
+          "max_length": 21,
+          "original": "[81][3B][02]YOSHIYUKI HAGIWARA<nl>",
+          "translated": "[81][3B][02]YOSHIYUKI HAGIWARA<nl>"
+        },
+        "11": {
+          "text_offset": "0x008914",
+          "pointer_offset": "0x008914",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 13,
+          "original": "[84][05]MUSIC IMAGE<nl>",
+          "translated": "[82][04]IMAGEN MUSICAL<nl>"
+        },
+        "12": {
+          "text_offset": "0x008922",
+          "pointer_offset": "0x008922",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 17,
+          "original": "[81][3B][04]YUKO KURAHASHI<nl>",
+          "translated": "[81][3B][04]YUKO KURAHASHI<nl>"
+        },
+        "13": {
+          "text_offset": "0x008934",
+          "pointer_offset": "0x008934",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 20,
+          "original": "[85][02]ASSOCIATE PRODUCER<nl>",
+          "translated": "[85][02]PRODUCTOR ASOCIADO<nl>"
+        },
+        "14": {
+          "text_offset": "0x008949",
+          "pointer_offset": "0x008949",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 13,
+          "original": "[81][3B][06]MIKE GALLO<nl>",
+          "translated": "[81][3B][06]MIKE GALLO<nl>"
+        },
+        "15": {
+          "text_offset": "0x008957",
+          "pointer_offset": "0x008957",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 17,
+          "original": "[84][03]PRODUCT MANAGER<nl>",
+          "translated": "[84][04]JEFE PRODUCTO<nl>"
+        },
+        "16": {
+          "text_offset": "0x008969",
+          "pointer_offset": "0x008969",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 16,
+          "original": "[81][3B][04]RANDY SEVERIN<nl>",
+          "translated": "[81][3B][04]RANDY SEVERIN<nl>"
+        },
+        "17": {
+          "text_offset": "0x00897A",
+          "pointer_offset": "0x00897A",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 14,
+          "original": "[84][05]DRAFT MANUAL<nl>",
+          "translated": "[84][04]MANUAL DISEÑO<nl>"
+        },
+        "18": {
+          "text_offset": "0x008989",
+          "pointer_offset": "0x008989",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 16,
+          "original": "[81][3B][04]HIROMI SUMIDA<nl>",
+          "translated": "[81][3B][04]HIROMI SUMIDA<nl>"
+        },
+        "19": {
+          "text_offset": "0x00899A",
+          "pointer_offset": "0x00899A",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 16,
+          "original": "[84][04]OVERSEAS DEPT.<nl>",
+          "translated": "[84][03]DEPTO. INTERNAC.<nl>"
+        },
+        "20": {
+          "text_offset": "0x0089AB",
+          "pointer_offset": "0x0089AB",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 13,
+          "original": "[81][3B][06]TED HIKAWA<nl>",
+          "translated": "[81][3B][06]TED HIKAWA<nl>"
+        },
+        "21": {
+          "text_offset": "0x0089B9",
+          "pointer_offset": "0x0089B9",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 17,
+          "original": "[81][3B][04]HARUHIKO INABA<nl>",
+          "translated": "[81][3B][04]HARUHIKO INABA<nl>"
+        },
+        "22": {
+          "text_offset": "0x0089CB",
+          "pointer_offset": "0x0089CB",
+          "original_bytes": 19,
+          "max_bytes": 19,
+          "max_length": 18,
+          "original": "[84][03]OFFICE ASSISTANT<nl>",
+          "translated": "[84][03]AYUDANTE OFICINA<nl>"
+        },
+        "23": {
+          "text_offset": "0x0089DE",
+          "pointer_offset": "0x0089DE",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 20,
+          "original": "[81][3B][03]YOSHIKO MATSUMOTO<nl>",
+          "translated": "[81][3B][03]YOSHIKO MATSUMOTO<nl>"
+        },
+        "24": {
+          "text_offset": "0x0089F3",
+          "pointer_offset": "0x0089F3",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 14,
+          "original": "[81][3B][05]MARIKO FUWA<nl>",
+          "translated": "[81][3B][05]MARIKO FUWA<nl>"
+        },
+        "25": {
+          "text_offset": "0x008A02",
+          "pointer_offset": "0x008A02",
+          "original_bytes": 22,
+          "max_bytes": 22,
+          "max_length": 21,
+          "original": "[85][01]PRODUCTION DIRECTOR<nl>",
+          "translated": "[85][02]DIR. DE PRODUCCIÓN<nl>"
+        },
+        "26": {
+          "text_offset": "0x008A18",
+          "pointer_offset": "0x008A18",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 17,
+          "original": "[81][3B][04]HIROYUKI FUKUI<nl>",
+          "translated": "[81][3B][04]HIROYUKI FUKUI<nl>"
+        },
+        "27": {
+          "text_offset": "0x008A2A",
+          "pointer_offset": "0x008A2A",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 20,
+          "original": "[85][02]EXECUTIVE PRODUCER<nl>",
+          "translated": "[85][03]PROD. EJECUTIVO<nl>"
+        },
+        "28": {
+          "text_offset": "0x008A3F",
+          "pointer_offset": "0x008A3F",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 20,
+          "original": "[81][3B][02]KUNIAKI KINOSHITA<nl>",
+          "translated": "[81][3B][02]KUNIAKI KINOSHITA<nl>"
+        },
+        "29": {
+          "text_offset": "0x008A54",
+          "pointer_offset": "0x008A54",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 14,
+          "original": "[8D][05]©1993 KONAMI<nl>",
+          "translated": "[8D][05]©1993 KONAMI<nl>"
+        },
+        "30": {
+          "text_offset": "0x008A63",
+          "pointer_offset": "0x008A63",
+          "original_bytes": 2,
+          "max_bytes": 2,
+          "max_length": 2,
+          "original": "[88][FF]",
+          "translated": "[88][FF]"
+        }
+      }
+    },
+    "ui": {
+      "text_address": "0x008C01",
+      "pointer_address": "0x008C01",
+      "method": "positioned_stream",
+      "allocation_strategy": "free_space_pool",
+      "note": "Textos de HUD, menu de pausa y pantallas de continuacion. Cada registro es [pos][0x98|0x99][texto][0xFE|0xFF]; pos = (fila<<5)|columna y 0x98/0x99 seleccionan la capa BG o la ventana.",
+      "messages": {
+        "0": {
+          "text_offset": "0x008C01",
+          "pointer_offset": "0x008C01",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[63][98]STAGE[FE]",
+          "translated": "[63][98]MARCA[FE]"
+        },
+        "1": {
+          "text_offset": "0x008C09",
+          "pointer_offset": "0x008C09",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[84][98]SCORE[FE]",
+          "translated": "[84][98]ETAPA[FE]"
+        },
+        "2": {
+          "text_offset": "0x008C11",
+          "pointer_offset": "0x008C11",
+          "original_bytes": 7,
+          "max_bytes": 7,
+          "max_length": 7,
+          "original": "[C3][98]TIME[FE]",
+          "translated": "[C3][98]BONO[FE]"
+        },
+        "3": {
+          "text_offset": "0x008C18",
+          "pointer_offset": "0x008C18",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[E4][98]BONUS[FE]",
+          "translated": "[E4][98]TIEMPO[FE]"
+        },
+        "4": {
+          "text_offset": "0x008C20",
+          "pointer_offset": "0x008C20",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[63][99]TOTAL[FE]",
+          "translated": "[63][99]MARCA[FE]"
+        },
+        "5": {
+          "text_offset": "0x008C28",
+          "pointer_offset": "0x008C28",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[84][99]SCORE[FE]",
+          "translated": "[84][99]TOTAL[FE]"
+        },
+        "6": {
+          "text_offset": "0x008C30",
+          "pointer_offset": "0x008C30",
+          "original_bytes": 7,
+          "max_bytes": 7,
+          "max_length": 7,
+          "original": "[C3][99]HIGH[FE]",
+          "translated": "[C3][99]MEJOR[FF]"
+        },
+        "7": {
+          "text_offset": "0x008C37",
+          "pointer_offset": "0x008C37",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[E4][99]SCORE[FF]",
+          "translated": "[E4][99]MARCA[FF]"
+        },
+        "8": {
+          "text_offset": "0x008C3F",
+          "pointer_offset": "0x008C3F",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 12,
+          "original": "[E5][98]GAME OVER[FF]",
+          "translated": "[E3][98]FIN DEL JUEGO[FF]"
+        },
+        "9": {
+          "text_offset": "0x008C4B",
+          "pointer_offset": "0x008C4B",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 16,
+          "original": "[43][98]CONFIGURATION[FE]",
+          "translated": "[43][98]CONFIGURACIÓN[FE]"
+        },
+        "10": {
+          "text_offset": "0x008C5B",
+          "pointer_offset": "0x008C5B",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "[C2][98]BUTTON A..[FE]",
+          "translated": "[C2][98]BOTÓN A..[FE]"
+        },
+        "11": {
+          "text_offset": "0x008C68",
+          "pointer_offset": "0x008C68",
+          "original_bytes": 6,
+          "max_bytes": 6,
+          "max_length": 6,
+          "original": "[E9][98]B..[FE]",
+          "translated": "[E8][98]B..[FE]"
+        },
+        "12": {
+          "text_offset": "0x008C6E",
+          "pointer_offset": "0x008C6E",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "[22][99]DIFFICULTY[FE]",
+          "translated": "[22][99]DIFICULTAD[FE]"
+        },
+        "13": {
+          "text_offset": "0x008C7B",
+          "pointer_offset": "0x008C7B",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "[82][99]CONTINUE  ..[FF]",
+          "translated": "[82][99]CONTINUAR ..[FF]"
+        },
+        "14": {
+          "text_offset": "0x008C8A",
+          "pointer_offset": "0x008C8A",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "[E2][99]EPISODE  ..[FF]",
+          "translated": "[E2][99]EPISODIO ..[FF]"
+        },
+        "15": {
+          "text_offset": "0x008C98",
+          "pointer_offset": "0x008C98",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "[CC][98]JUMP  [FE]",
+          "translated": "[CC][98]SALTAR[FE]"
+        },
+        "16": {
+          "text_offset": "0x008CA1",
+          "pointer_offset": "0x008CA1",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "[EC][98]ATTACK[FF]",
+          "translated": "[EC][98]ATACAR[FF]"
+        },
+        "17": {
+          "text_offset": "0x008CAA",
+          "pointer_offset": "0x008CAA",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "[CC][98]ATTACK[FE]",
+          "translated": "[CC][98]ATACAR[FE]"
+        },
+        "18": {
+          "text_offset": "0x008CB3",
+          "pointer_offset": "0x008CB3",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "[EC][98]JUMP  [FF]",
+          "translated": "[EC][98]SALTAR[FF]"
+        },
+        "19": {
+          "text_offset": "0x008CBC",
+          "pointer_offset": "0x008CBC",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "[4A][99]..NORMAL[FF]",
+          "translated": "[4A][99]..NORMAL [FF]"
+        },
+        "20": {
+          "text_offset": "0x008CC7",
+          "pointer_offset": "0x008CC7",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "[4A][99]..HARD  [FF]",
+          "translated": "[4A][99]..DIFÍCIL[FF]"
+        },
+        "21": {
+          "text_offset": "0x008CD2",
+          "pointer_offset": "0x008CD2",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "[25][99]CONTINUE ?[FE]",
+          "translated": "[24][99]¿CONTINUAR?[FE]"
+        },
+        "22": {
+          "text_offset": "0x008CDF",
+          "pointer_offset": "0x008CDF",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "[85][99]YES     NO[FF]",
+          "translated": "[85][99]SÍ      NO[FF]"
+        },
+        "23": {
+          "text_offset": "0x008CEC",
+          "pointer_offset": "0x008CEC",
+          "original_bytes": 18,
+          "max_bytes": 18,
+          "max_length": 18,
+          "original": "[02][99]TO BE CONTINUED[FF]",
+          "translated": "[05][99]CONTINUARÁ[FF]"
+        },
+        "24": {
+          "text_offset": "0x008CFE",
+          "pointer_offset": "0x008CFE",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 12,
+          "original": "[C2][98]THANK YOU[FE]",
+          "translated": "[C2][98]¡GRACIAS[FE]"
+        },
+        "25": {
+          "text_offset": "0x008D0A",
+          "pointer_offset": "0x008D0A",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "[E6][98]FOR PLAYING![FF]",
+          "translated": "[E8][98]POR JUGAR![FF]"
+        }
+      }
+    },
+    "episode_titles": {
+      "text_address": "0x009C3B",
+      "pointer_address": "0x009C3B",
+      "method": "positioned_stream",
+      "allocation_strategy": "free_space_pool",
+      "note": "Titulos de los cinco episodios en la pantalla de seleccion. Mismo formato que el bloque ui; el titulo se reparte en dos registros (dos lineas).",
+      "messages": {
+        "0": {
+          "text_offset": "0x009C3B",
+          "pointer_offset": "0x009C3B",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[C7][98]EPS.1[FE]",
+          "translated": "[C7][98]EP.1 [FE]"
+        },
+        "1": {
+          "text_offset": "0x009C43",
+          "pointer_offset": "0x009C43",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "[22][99]“THE JOKE'S[FE]",
+          "translated": "[22][99]“LA BROMA ES[FE]"
+        },
+        "2": {
+          "text_offset": "0x009C51",
+          "pointer_offset": "0x009C51",
+          "original_bytes": 10,
+          "max_bytes": 10,
+          "max_length": 10,
+          "original": "[4B][99]ON YOU”[FF]",
+          "translated": "[4A][99]PARA TI”[FF]"
+        },
+        "3": {
+          "text_offset": "0x009C5B",
+          "pointer_offset": "0x009C5B",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[C7][98]EPS.2[FE]",
+          "translated": "[C7][98]EP.2 [FE]"
+        },
+        "4": {
+          "text_offset": "0x009C63",
+          "pointer_offset": "0x009C63",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 16,
+          "original": "[22][99]“THE CHILL OF[FE]",
+          "translated": "[22][99]“EL FRÍO DE[FE]"
+        },
+        "5": {
+          "text_offset": "0x009C73",
+          "pointer_offset": "0x009C73",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "[47][99]A LIFETIME”[FF]",
+          "translated": "[4A][99]TU VIDA”[FF]"
+        },
+        "6": {
+          "text_offset": "0x009C81",
+          "pointer_offset": "0x009C81",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[C7][98]EPS.3[FE]",
+          "translated": "[C7][98]EP.3 [FE]"
+        },
+        "7": {
+          "text_offset": "0x009C89",
+          "pointer_offset": "0x009C89",
+          "original_bytes": 21,
+          "max_bytes": 21,
+          "max_length": 21,
+          "original": "[21][99]“THE GREEN MENACE”[FF]",
+          "translated": "[21][99]“LA AMENAZA VERDE”[FF]"
+        },
+        "8": {
+          "text_offset": "0x009C9E",
+          "pointer_offset": "0x009C9E",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[C7][98]EPS.4[FE]",
+          "translated": "[C7][98]EP.4 [FE]"
+        },
+        "9": {
+          "text_offset": "0x009CA6",
+          "pointer_offset": "0x009CA6",
+          "original_bytes": 16,
+          "max_bytes": 16,
+          "max_length": 16,
+          "original": "[22][99]“BANK ROBBING[FE]",
+          "translated": "[22][99]“ROBAR UN[FE]"
+        },
+        "10": {
+          "text_offset": "0x009CB6",
+          "pointer_offset": "0x009CB6",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 12,
+          "original": "[49][99]IS A GAS”[FF]",
+          "translated": "[47][99]BANCO MOLA”[FF]"
+        },
+        "11": {
+          "text_offset": "0x009CC2",
+          "pointer_offset": "0x009CC2",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "[C7][98]EPS.5[FE]",
+          "translated": "[C7][98]EP.5 [FE]"
+        },
+        "12": {
+          "text_offset": "0x009CCA",
+          "pointer_offset": "0x009CCA",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "[22][99]“THE JOKER'S[FE]",
+          "translated": "[22][99]“¿LA RISA FINAL[FE]"
+        },
+        "13": {
+          "text_offset": "0x009CD9",
+          "pointer_offset": "0x009CD9",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "[46][99]LAST LAUGH?”[FF]",
+          "translated": "[47][99]DEL JOKER?”[FF]"
+        }
+      }
+    },
+    "copyright_screen": {
+      "text_address": "0x01BF5F",
+      "pointer_address": "0x01BF5F",
+      "method": "compressed_tilemap",
+      "allocation_strategy": "free_space_pool",
+      "note": "Pantalla de copyright. No es un stream de texto sino un mapa BG de 32x18 tiles comprimido con LZSS en 0x1BF5F (158 bytes; el banco 6 acaba en 0x1BFFF, asi que solo quedan 161). Cada mensaje es una fila de 32 tiles con los mismos codigos que los textos: 0x00 = espacio y los huecos sobrantes de la fila se rellenan con 0x00 al insertar. La fila se escribe con las mayusculas del juego, sin acentos, y debe caber en 32 columnas.",
+      "messages": {
+        "0": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "1": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "2": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "BATMAN AND ALL",
+          "translated": "BATMAN Y TODOS LOS"
+        },
+        "3": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "4": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "RELATED ELEMENTS",
+          "translated": "ELEMENTOS ASOCIADOS"
+        },
+        "5": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "6": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "ARE THE PROPERTY OF",
+          "translated": "SON PROPIEDAD DE"
+        },
+        "7": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "8": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "DC COMICS INC.",
+          "translated": "DC COMICS INC."
+        },
+        "9": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "10": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "TM & © 1993.",
+          "translated": "TM Y © 1993."
+        },
+        "11": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "12": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "ALL RIGHTS RESERVED.",
+          "translated": "DERECHOS RESERVADOS."
+        },
+        "13": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "14": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "15": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "  GAME ©1993 KONAMI.",
+          "translated": "JUEGO © 1993 KONAMI."
+        },
+        "16": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "17": {
+          "text_offset": "0x01BF5F",
+          "pointer_offset": "0x01BF5F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        }
+      }
+    },
+    "title_screen": {
+      "text_address": "0x01BE3F",
+      "pointer_address": "0x01BE3F",
+      "method": "compressed_tilemap",
+      "allocation_strategy": "free_space_pool",
+      "note": "Pantalla de titulo: mapa BG de 32x18 tiles comprimido en 0x1BE3F (288 bytes, justo hasta el mapa de copyright). Las filas 0-15 son el logotipo dibujado con tiles (no son texto y se reinsertan identicas); la fila 17 es el aviso 'LICENSED BY NINTENDO', que si se traduce (max. 32 columnas).",
+      "messages": {
+        "0": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "1": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "       [80][81][82][83][84]",
+          "translated": ""
+        },
+        "2": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "       [85][82][86][87][88][89]",
+          "translated": ""
+        },
+        "3": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "      [8A][82][82][8B] [8C][8D][8E]",
+          "translated": ""
+        },
+        "4": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "   [8F][90] [91][82][82][92][93][94][95][96][97]",
+          "translated": ""
+        },
+        "5": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "  [98][99][9A][9B] [9C][82][9D][9E][9F][A0][A1][A2][A3][A4][A5]",
+          "translated": ""
+        },
+        "6": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": " [A6][A7][A8][A9][AA][AB][AC][AD][AE][AF][A0]      [B0]",
+          "translated": ""
+        },
+        "7": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": " [B1][B2][B3][B4][A1][B5][B6][B7][B8][B9]       [BA]",
+          "translated": ""
+        },
+        "8": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[BB][BC] [C3][DA][DD][DE] [E0] [E2][E5][DD][DE] [E8][C2] [C4][C6]",
+          "translated": ""
+        },
+        "9": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[BE][BF] [C3][DB] [DF] [E1] [E3][E6] [DF] [E9][C2] [C5][C2]",
+          "translated": ""
+        },
+        "10": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[C1]  [C3][DC] [DF] [E1] [E4][E7] [DF] [E9][C2] [C3][C2]",
+          "translated": ""
+        },
+        "11": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[C1]  [CC][EA][EB][CC][EC][ED][CC][ED][CC][EE][EF][ED][CC][CC] [C3][C2]",
+          "translated": ""
+        },
+        "12": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[C4]   [F0][F1][F2][F3][F4][F5][F6][F7][F8][F9][FA][FB]  [C7][BF]",
+          "translated": ""
+        },
+        "13": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[C5][C6][CB][CC][CD] [CB][CC][CC][CD]  [D2][D3]    [BD]",
+          "translated": ""
+        },
+        "14": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "[C8][C9]   [CE]    [CF][D1]  [D4][D8][D5][D6][C0]",
+          "translated": ""
+        },
+        "15": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": " [CA]        [D0]   [D7]  [91][D9]",
+          "translated": ""
+        },
+        "16": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "",
+          "translated": ""
+        },
+        "17": {
+          "text_offset": "0x01BE3F",
+          "pointer_offset": "0x01BE3F",
+          "original_bytes": 32,
+          "max_bytes": 32,
+          "max_length": 32,
+          "original": "LICENSED BY NINTENDO",
+          "translated": "LICENCIA DE NINTENDO"
+        }
+      }
+    },
+    "episodes": {
+      "text_address": "0x009529",
+      "pointer_address": "0x0094D9",
+      "method": "packed_6bit_panels",
+      "allocation_strategy": "free_space_pool",
+      "note": "Paneles de historia previos a cada episodio (40 entradas). Cada entrada es [N] + N codigos de 6 bits (4 por cada 3 bytes); la tabla de 40 punteros esta en 0x94D9. El primer codigo de cada linea es la sangria (0x02 = una columna), asi que caben 19 caracteres por linea; 0x3C = <nl>, 0x3D = <pg>, 0x3E = <end> y 0x3F termina. Las cadenas suman 1800 bytes en 0x9529-0x9C30 (las entradas vacias comparten un unico registro de 3 bytes) y lo que no cabe se coloca en el pool libre del banco 2, porque cada panel se lee por su puntero.",
+      "messages": {
+        "0": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094D9",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "1": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094DB",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "2": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094DD",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "3": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094DF",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "4": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094E1",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "5": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094E3",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "6": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094E5",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "7": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094E7",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "8": {
+          "text_offset": "0x00952C",
+          "pointer_offset": "0x0094E9",
+          "original_bytes": 67,
+          "max_bytes": 67,
+          "max_length": 20,
+          "original": "[02]“HA! HA!  HERE'S A<nl>[02]CUTE, FUZZY<nl>[02]EXPLODING BEAR<nl>[02]FOR ALL THE PEOPLE<nl>[02]OF GOTHAM CITY!”<end>",
+          "translated": "[02]“¡JA JA! ¡AQUÍ<nl>[02]TENÉIS UN OSITO<nl>[02]ADORABLE Y<nl>[02]EXPLOSIVO PARA<nl>[02]TODO GOTHAM!”<end>"
+        },
+        "9": {
+          "text_offset": "0x00956F",
+          "pointer_offset": "0x0094EB",
+          "original_bytes": 106,
+          "max_bytes": 106,
+          "max_length": 20,
+          "original": "[02]“THE PEOPLE OF<nl>[02]GOTHAM CITY WILL<nl>[02]BE [0E]BURSTING' WITH<nl>[02]LAUGHTER BY<nl>[02]TOMORROW MORNING!<pg>[02]LET'S SEE THAT<nl>[02]WINGED FREAK TRY<nl>[02]TO SAVE THEM ALL!”<end>",
+          "translated": "[02]“LA GENTE DE<nl>[02]GOTHAM SE MORIRÁ<nl>[02]DE RISA MAÑANA POR<nl>[02]LA MAÑANA!”<pg>[02]“¡VEAMOS SI ESE<nl>[02]BICHO ALADO PUEDE<nl>[02]SALVARLOS!”<end>"
+        },
+        "10": {
+          "text_offset": "0x0095D9",
+          "pointer_offset": "0x0094ED",
+          "original_bytes": 61,
+          "max_bytes": 61,
+          "max_length": 20,
+          "original": "[02]“HEY BATMAN, LET<nl>[02]THE PEOPLE KNOW<nl>[02]WHO'S REALLY IN<nl>[02]CONTROL IN GOTHAM<nl>[02]CITY!”<end>",
+          "translated": "[02]“¡BATMAN, QUÉ SEPA<nl>[02]LA GENTE QUIÉN<nl>[02]MANDA DE VERDAD EN<nl>[02]GOTHAM!”<end>"
+        },
+        "11": {
+          "text_offset": "0x009616",
+          "pointer_offset": "0x0094EF",
+          "original_bytes": 71,
+          "max_bytes": 71,
+          "max_length": 20,
+          "original": "[02]“I KNOW YOU CAN<nl>[02]HEAR ME, BATMAN!<nl>[02]HA! HA!”<pg>[02]“YOU'RE GOING BACK<nl>[02]TO ARKHAM ASYLUM,<nl>[02]JOKER!”<end>",
+          "translated": "[02]“¡SÉ QUE ME OYES,<nl>[02]BATMAN! ¡JA JA!”<pg>[02]“¡VUELVES A<nl>[02]ARKHAM, JOKER!”<end>"
+        },
+        "12": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094F1",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "13": {
+          "text_offset": "0x00965D",
+          "pointer_offset": "0x0094F3",
+          "original_bytes": 92,
+          "max_bytes": 92,
+          "max_length": 20,
+          "original": "[02]“SHEETS OF ICE<nl>[02]HAVE CRIPPLED<nl>[02]GOTHAM CITY IN<nl>[02]ONE OF THE WORST<nl>[02]ICE STORMS EVER!<pg>[02]THIS IS SUMMER<nl>[02]GLEESON<nl>[02]REPORTING.”<end>",
+          "translated": "[02]“¡EL HIELO HA<nl>[02]PARALIZADO GOTHAM<nl>[02]EN UNA DE LAS<nl>[02]PEORES TORMENTAS<nl>[02]DE HIELO!”<pg>[02]“SOY SUMMER<nl>[02]GLEESON,<nl>[02]INFORMANDO.”<end>"
+        },
+        "14": {
+          "text_offset": "0x0096B9",
+          "pointer_offset": "0x0094F5",
+          "original_bytes": 57,
+          "max_bytes": 57,
+          "max_length": 20,
+          "original": "[02]“POOR HUMANS...<nl>[01]<nl>[02]MAY YOUR OWN COLD<nl>[02]HEARTS REALIZE THE<nl>[02]PAIN IN MINE!”<end>",
+          "translated": "[02]“POBRES HUMANOS...<nl>[01]<nl>[02]¡OJALÁ VUESTROS<nl>[02]FRÍOS CORAZONES<nl>[02]SIENTAN MI DOLOR!”<end>"
+        },
+        "15": {
+          "text_offset": "0x0096F2",
+          "pointer_offset": "0x0094F7",
+          "original_bytes": 36,
+          "max_bytes": 36,
+          "max_length": 20,
+          "original": "[02]“MR.FREEZE,<nl>[02]WHY DON'T YOU JUST<nl>[02]CHILL OUT!”<end>",
+          "translated": "[02]“SR. FRÍO,<nl>[02]¿POR QUÉ NO TE<nl>[02]CALMAS UN POCO?”<end>"
+        },
+        "16": {
+          "text_offset": "0x009716",
+          "pointer_offset": "0x0094F9",
+          "original_bytes": 38,
+          "max_bytes": 38,
+          "max_length": 20,
+          "original": "[02]“I WON'T MISS THIS<nl>[02]CHANCE TO DESTROY<nl>[02]BATMAN!”<end>",
+          "translated": "[02]“¡NO PIENSO PERDER<nl>[02]LA OCASIÓN DE<nl>[02]DESTRUIR A<nl>[02]BATMAN!”<end>"
+        },
+        "17": {
+          "text_offset": "0x00973C",
+          "pointer_offset": "0x0094FB",
+          "original_bytes": 40,
+          "max_bytes": 40,
+          "max_length": 20,
+          "original": "[02]“DON'T WORRY<nl>[02]ROBIN!  I'LL PUT<nl>[02]MR.FREEZE ON ICE!”<end>",
+          "translated": "[02]“¡NO TEMAS, ROBIN!<nl>[02]¡YO PONGO AL SR. <nl>[02]FRÍO EN EL<nl>[02]CONGELADOR!”<end>"
+        },
+        "18": {
+          "text_offset": "0x009764",
+          "pointer_offset": "0x0094FD",
+          "original_bytes": 50,
+          "max_bytes": 50,
+          "max_length": 20,
+          "original": "[02]“BATMAN,<nl>[02]I'LL HANDLE THE<nl>[02]SCARECROW, YOU GO<nl>[02]AFTER MR.FREEZE!”<end>",
+          "translated": "[02]“BATMAN, YO ME<nl>[02]OCUPO DEL<nl>[02]ESPANTAPÁJAROS,<nl>[02]¡TÚ VE A POR EL<nl>[02]SR. FRÍO!”<end>"
+        },
+        "19": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x0094FF",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "20": {
+          "text_offset": "0x009796",
+          "pointer_offset": "0x009501",
+          "original_bytes": 63,
+          "max_bytes": 63,
+          "max_length": 20,
+          "original": "[02]“YOU'VE ALWAYS<nl>[02]BEEN MY FAVORITE,<nl>[02]BATMAN.  HARVEY<nl>[02]DENT IS TOO BORING<nl>[02]FOR ME!”<end>",
+          "translated": "[02]“¡SIEMPRE HAS SIDO<nl>[02]MI FAVORITO,<nl>[02]BATMAN. HARVEY<nl>[02]DENT ES DEMASIADO<nl>[02]ABURRIDO PARA MÍ!”<end>"
+        },
+        "21": {
+          "text_offset": "0x0097D5",
+          "pointer_offset": "0x009503",
+          "original_bytes": 102,
+          "max_bytes": 102,
+          "max_length": 20,
+          "original": "[02]“SOMEBODY HAS<nl>[02]KIDNAPPED HARVEY!<nl>[02]WE DON'T KNOW WHO<nl>[02]DID IT OR WHERE<nl>[02]THEY ARE!<pg>[02]BATMAN, WE HAVE TO<nl>[02]FIND HIM AS SOON<nl>[02]AS POSSIBLE!”<end>",
+          "translated": "[02]“¡HAN SECUESTRADO<nl>[02]A HARVEY!<nl>[02]¡NO SABEMOS QUIÉN<nl>[02]NI DÓNDE ESTÁ!”<pg>[02]“¡BATMAN, HAY QUE<nl>[02]ENCONTRARLO CUANTO<nl>[02]ANTES!”<end>"
+        },
+        "22": {
+          "text_offset": "0x00983B",
+          "pointer_offset": "0x009505",
+          "original_bytes": 49,
+          "max_bytes": 49,
+          "max_length": 20,
+          "original": "[02]“I'M KEEPING<nl>[02]HARVEY DENT!<nl>[02]YOU'RE THE NEXT<nl>[02]TARGET, BATMAN!”<end>",
+          "translated": "[02]“TENGO A HARVEY<nl>[02]DENT.<nl>[02]¡TÚ ERES EL<nl>[02]SIGUIENTE,<nl>[02]BATMAN!”<end>"
+        },
+        "23": {
+          "text_offset": "0x00986C",
+          "pointer_offset": "0x009507",
+          "original_bytes": 94,
+          "max_bytes": 94,
+          "max_length": 20,
+          "original": "[02]“MASTER BRUCE,<nl>[02]I HAVE RECEIVED<nl>[02]A MESSAGE FROM<nl>[02]POISON IVY!<pg>[02]SHE SAID THAT<nl>[02]YOU SHOULD TRY TO<nl>[02]ATTEND MR.DENT'S<nl>[02]PARTY!”<end>",
+          "translated": "[02]“¡SEÑOR BRUCE,<nl>[02]HE RECIBIDO UN<nl>[02]MENSAJE DE<nl>[02]HIEDRA VENENOSA!”<pg>[02]“¡DICE QUE DEBERÍA<nl>[02]IR A LA FIESTA DEL<nl>[02]SR. DENT!”<end>"
+        },
+        "24": {
+          "text_offset": "0x0098CA",
+          "pointer_offset": "0x009509",
+          "original_bytes": 64,
+          "max_bytes": 64,
+          "max_length": 20,
+          "original": "[02]“COMMISSIONER,<nl>[02]LEAVE DENT TO ME!<nl>[02]IT SEEMS THAT HE<nl>[02]IS NOT HER PRIMARY<nl>[02]CONCERN!”<end>",
+          "translated": "[02]“¡COMISARIO,<nl>[02]DEJE A DENT EN MIS<nl>[02]MANOS!<nl>[02]¡NO PARECE SU<nl>[02]PRIORIDAD!”<end>"
+        },
+        "25": {
+          "text_offset": "0x00990A",
+          "pointer_offset": "0x00950B",
+          "original_bytes": 66,
+          "max_bytes": 66,
+          "max_length": 20,
+          "original": "[02]“I'M SORRY SELINA,<nl>[02]HARVEY IS IN<nl>[02]DANGER AND NOTHING<nl>[02]CAN STOP ME FROM<nl>[02]SAVING HIM!”<end>",
+          "translated": "[02]“LO SIENTO,<nl>[02]SELINA. ¡HARVEY<nl>[02]ESTÁ EN PELIGRO Y<nl>[02]NADA ME DETENDRÁ!”<end>"
+        },
+        "26": {
+          "text_offset": "0x009529",
+          "pointer_offset": "0x00950D",
+          "original_bytes": 3,
+          "max_bytes": 3,
+          "max_length": 20,
+          "original": "[01][3F]",
+          "translated": "[01][3F]"
+        },
+        "27": {
+          "text_offset": "0x00994C",
+          "pointer_offset": "0x00950F",
+          "original_bytes": 67,
+          "max_bytes": 67,
+          "max_length": 20,
+          "original": "[02]“COMMISSIONER,<nl>[02]THERE'S UMBRELLAS<nl>[02]RAININ' DOWN ALL<nl>[02]OVER THE CITY!”<pg>[02]“I KNOW, HARRY!”<end>",
+          "translated": "[02]“¡COMISARIO,<nl>[02]LLUEVEN PARAGUAS<nl>[02]POR TODA LA<nl>[02]CIUDAD!”<pg>[02]“¡LO SÉ, HARRY!”<end>"
+        },
+        "28": {
+          "text_offset": "0x00998F",
+          "pointer_offset": "0x009511",
+          "original_bytes": 73,
+          "max_bytes": 73,
+          "max_length": 20,
+          "original": "[02]“I SEE MY PARASOL<nl>[02]BOMBS ARE CAUSING<nl>[02]PANDEMONIUM AMONG<nl>[02]THE SNIVELING FOLK<nl>[02]OF GOTHAM CITY!”<end>",
+          "translated": "[02]“¡MIS BOMBAS<nl>[02]PARAGUAS CAUSAN EL<nl>[02]PÁNICO ENTRE LA<nl>[02]CHUSMA DE GOTHAM!”<end>"
+        },
+        "29": {
+          "text_offset": "0x0099D8",
+          "pointer_offset": "0x009513",
+          "original_bytes": 35,
+          "max_bytes": 35,
+          "max_length": 20,
+          "original": "[02]“HEY, PENGUIN!<nl>[02]WHEN IS A BAT NOT<nl>[02]A BAT??”<end>",
+          "translated": "[02]“¡EH, PINGÜINO!<nl>[02]¿¿CUÁNDO UN<nl>[02]MURCIÉLAGO NO ES<nl>[02]UN MURCIÉLAGO??”<end>"
+        },
+        "30": {
+          "text_offset": "0x0099FB",
+          "pointer_offset": "0x009515",
+          "original_bytes": 68,
+          "max_bytes": 68,
+          "max_length": 20,
+          "original": "[02]“THE PENGUIN AND<nl>[02]THE RIDDLER HAVE<nl>[02]ESCAPED, IT MUST<nl>[02]BE OPEN HOUSE AT<nl>[02]ARKHAM ASYLUM!”<end>",
+          "translated": "[02]“¡EL PINGÜINO Y<nl>[02]ENIGMA SE HAN<nl>[02]ESCAPADO, PUERTA<nl>[02]ABIERTA EN<nl>[02]ARKHAM!”<end>"
+        },
+        "31": {
+          "text_offset": "0x009A3F",
+          "pointer_offset": "0x009517",
+          "original_bytes": 42,
+          "max_bytes": 42,
+          "max_length": 20,
+          "original": "[02]“I'M SO DELIGHTED<nl>[02]THAT YOU COULD<nl>[02]MAKE IT, BATMAN!”<end>",
+          "translated": "[02]“¡ME ALEGRA MUCHO<nl>[02]QUE HAYAS VENIDO,<nl>[02]BATMAN!”<end>"
+        },
+        "32": {
+          "text_offset": "0x009A69",
+          "pointer_offset": "0x009519",
+          "original_bytes": 64,
+          "max_bytes": 64,
+          "max_length": 20,
+          "original": "[02]“BATMAN, WE HAVE<nl>[02]TO HURRY!  THE<nl>[02]PENGUIN'S TRYING<nl>[02]TO GET AWAY IN HIS<nl>[02]AIRSHIP!”<end>",
+          "translated": "[02]“¡BATMAN, DATE<nl>[02]PRISA! ¡EL<nl>[02]PINGÜINO HUYE EN<nl>[02]SU DIRIGIBLE!”<end>"
+        },
+        "33": {
+          "text_offset": "0x009AA9",
+          "pointer_offset": "0x00951B",
+          "original_bytes": 51,
+          "max_bytes": 51,
+          "max_length": 20,
+          "original": "[02]“ROBIN, WAIT BY<nl>[02]THE BATPLANE,<nl>[02]I'LL TAKE CARE OF<nl>[02]THE PENGUIN!”<end>",
+          "translated": "[02]“ROBIN, ESPERA EN<nl>[02]EL BATAVIÓN,<nl>[02]¡YO ME OCUPO DEL<nl>[02]PINGÜINO!”<end>"
+        },
+        "34": {
+          "text_offset": "0x009ADC",
+          "pointer_offset": "0x00951D",
+          "original_bytes": 58,
+          "max_bytes": 58,
+          "max_length": 20,
+          "original": "[02]“LET'S LEAVE HIM<nl>[02]FOR THE POLICE.”<nl>[01]<nl>[02]“IT'S REALLY COLD<nl>[02]TONIGHT, BATMAN!”<pg>",
+          "translated": "[02]“DEJÉMOSELO A LA<nl>[02]POLICÍA.”<nl>[01]<nl>[02]“¡HACE UN FRÍO<nl>[02]TERRIBLE, BATMAN!”<pg>"
+        },
+        "35": {
+          "text_offset": "0x009B16",
+          "pointer_offset": "0x00951F",
+          "original_bytes": 28,
+          "max_bytes": 28,
+          "max_length": 20,
+          "original": "[02]“OH NO!! ROBIN,<nl>[02]WE'VE BEEN HIT!!”<end>",
+          "translated": "[02]“¡¡OH NO!! ROBIN,<nl>[02]¡¡NOS HAN DADO!!”<end>"
+        },
+        "36": {
+          "text_offset": "0x009B32",
+          "pointer_offset": "0x009521",
+          "original_bytes": 64,
+          "max_bytes": 64,
+          "max_length": 20,
+          "original": "[02]“THIS FLIGHT<nl>[02]DEPARTS IN NINETY<nl>[02]SECONDS!  TOO BAD<nl>[02]YOU CAN'T FLY<nl>[02]LITTLE BIRDY!”<end>",
+          "translated": "[02]“¡ESTE VUELO SALE<nl>[02]EN NOVENTA<nl>[02]SEGUNDOS! ¡QUÉ<nl>[02]PENA, PAJARITO,<nl>[02]NO PUEDES VOLAR!”<end>"
+        },
+        "37": {
+          "text_offset": "0x009B72",
+          "pointer_offset": "0x009523",
+          "original_bytes": 57,
+          "max_bytes": 57,
+          "max_length": 20,
+          "original": "[02]“HA HA HA!!<nl>[02]IT'S DIFFICULT<nl>[02]TO FLY WITH YOUR<nl>[02]WING CLIPPED,<nl>[02]ISN'T IT?”<end>",
+          "translated": "[02]“¡¡JA JA JA!!<nl>[02]ES DIFÍCIL VOLAR<nl>[02]CON EL ALA<nl>[02]CORTADA, ¿NO?”<end>"
+        },
+        "38": {
+          "text_offset": "0x009BAB",
+          "pointer_offset": "0x009525",
+          "original_bytes": 22,
+          "max_bytes": 22,
+          "max_length": 20,
+          "original": "[02]“IT'S YOU AGAIN,<nl>[02]JOKER!!”<end>",
+          "translated": "[02]“¡¡ERES TÚ OTRA<nl>[02]VEZ, JOKER!!”<end>"
+        },
+        "39": {
+          "text_offset": "0x009BC1",
+          "pointer_offset": "0x009527",
+          "original_bytes": 112,
+          "max_bytes": 112,
+          "max_length": 20,
+          "original": "[02]“OK ROBIN, THE<nl>[02]POLICE WILL BE<nl>[02]HERE SOON.<nl>[02]LET'S GO HOME!”<pg>[02]“I COULD REALLY GO<nl>[02]FOR A HOT MEAL!”<pg>[02]“I'LL HAVE ALFRED<nl>[02]PREPARE SOMETHING<nl>[02]FOR US!”<end>",
+          "translated": "[02]“VAMOS, ROBIN, LA<nl>[02]POLICÍA LLEGARÁ<nl>[02]PRONTO. ¡A CASA!”<pg>[02]“¡ME TOMARÍA ALGO<nl>[02]CALIENTE!”<pg>[02]“¡LE DIRÉ A ALFRED<nl>[02]QUE NOS PREPARE<nl>[02]ALGO!”<end>"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,618 @@
+{
+  "schema": 1,
+  "comment": "Textos de Doom Troopers (USA) traducidos al castellano. Estrategia in_place: cada cadena cabe en original_bytes; el relleno con espacios y el plegado de acentos se aplican en la inserción.",
+  "blocks": {
+    "legal_screen": {
+      "text_address": "0x056BCC",
+      "pointer_address": "0x000000",
+      "method": "null_terminated",
+      "allocation_strategy": "in_place",
+      "note": "Aviso legal de la pantalla SEGA. Prefijos de control (0x06,0x0C,0x0D,0x04...) y terminador 0x00 fuera del texto, no se tocan.",
+      "messages": {
+        "0": {
+          "text_offset": "0x056BCD",
+          "pointer_offset": "0x000000",
+          "original_bytes": 27,
+          "max_bytes": 27,
+          "max_length": 27,
+          "original": "DEVELOPED FOR USE ONLY WITH",
+          "translated": "DESARROLLADO PARA USO CON"
+        },
+        "1": {
+          "text_offset": "0x056BED",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "SYSTEMS.",
+          "translated": "EQUIPOS."
+        },
+        "2": {
+          "text_offset": "0x056BF7",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "NTSC MEGA DRIVE",
+          "translated": "NTSC MEGA DRIVE"
+        },
+        "3": {
+          "text_offset": "0x056C08",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 12,
+          "original": "NTSC GENESIS",
+          "translated": "NTSC GENESIS"
+        },
+        "4": {
+          "text_offset": "0x056C16",
+          "pointer_offset": "0x000000",
+          "original_bytes": 31,
+          "max_bytes": 31,
+          "max_length": 31,
+          "original": "PAL AND FRENCH SECAM MEGA DRIVE",
+          "translated": "PAL Y SECAM FRANCÉS MEGA DRIVE"
+        }
+      }
+    },
+    "level_select": {
+      "text_address": "0x057034",
+      "pointer_address": "0x000000",
+      "method": "null_terminated",
+      "allocation_strategy": "in_place",
+      "note": "Titulo beta y lista de niveles. Referenciado por LEA (d16,PC). Cadenas empaquetadas terminadas en 0x00.",
+      "messages": {
+        "0": {
+          "text_offset": "0x057036",
+          "pointer_offset": "0x000000",
+          "original_bytes": 37,
+          "max_bytes": 37,
+          "max_length": 37,
+          "original": "  TITLE SCREEN VERSION BETA1 08:04:95",
+          "translated": "  PANTALLA TÍTULO BETA1 08:04:95"
+        },
+        "1": {
+          "text_offset": "0x05705C",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  VENUS   1",
+          "translated": "  VENUS   1"
+        },
+        "2": {
+          "text_offset": "0x057068",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  VENUS   2",
+          "translated": "  VENUS   2"
+        },
+        "3": {
+          "text_offset": "0x057074",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "  VENUS   BOSS",
+          "translated": "  VENUS   JEFE"
+        },
+        "4": {
+          "text_offset": "0x057083",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  MERCURY 1",
+          "translated": " MERCURIO 1"
+        },
+        "5": {
+          "text_offset": "0x05708F",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  MERCURY 2",
+          "translated": " MERCURIO 2"
+        },
+        "6": {
+          "text_offset": "0x05709B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "  MERCURY BOSS",
+          "translated": " MERCURIO JEFE"
+        },
+        "7": {
+          "text_offset": "0x0570AA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  PLUTO   1",
+          "translated": "  PLUTÓN  1"
+        },
+        "8": {
+          "text_offset": "0x0570B6",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  PLUTO   2",
+          "translated": "  PLUTÓN  2"
+        },
+        "9": {
+          "text_offset": "0x0570C2",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "  PLUTO   BOSS",
+          "translated": "  PLUTÓN  JEFE"
+        },
+        "10": {
+          "text_offset": "0x0570D1",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  NERO    1",
+          "translated": "  NERO    1"
+        },
+        "11": {
+          "text_offset": "0x0570DD",
+          "pointer_offset": "0x000000",
+          "original_bytes": 11,
+          "max_bytes": 11,
+          "max_length": 11,
+          "original": "  NERO    2",
+          "translated": "  NERO    2"
+        },
+        "12": {
+          "text_offset": "0x0570E9",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "  NERO    BOSS",
+          "translated": "  NERO    JEFE"
+        },
+        "13": {
+          "text_offset": "0x0570F8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 14,
+          "max_bytes": 14,
+          "max_length": 14,
+          "original": "  SECRET LEVEL",
+          "translated": "  NIVEL OCULTO"
+        },
+        "14": {
+          "text_offset": "0x057107",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "  END CREDITS",
+          "translated": "  CRÉDITOS"
+        }
+      }
+    },
+    "game_over": {
+      "text_address": "0x0575EA",
+      "pointer_address": "0x000000",
+      "method": "null_terminated",
+      "allocation_strategy": "in_place",
+      "note": "Textos CONTINUE / GAME OVER (referenciados por LEA (d16,PC)).",
+      "messages": {
+        "0": {
+          "text_offset": "0x0575EA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "CONTINUE",
+          "translated": "  SEGUIR"
+        },
+        "1": {
+          "text_offset": "0x0575F3",
+          "pointer_offset": "0x000000",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "GAME OVER",
+          "translated": "FIN JUEGO"
+        }
+      }
+    },
+    "mission_result": {
+      "text_address": "0x0579CC",
+      "pointer_address": "0x000000",
+      "method": "null_terminated",
+      "allocation_strategy": "in_place",
+      "note": "Pantalla de resultados de mision (referencias LEA (d16,PC)).",
+      "messages": {
+        "0": {
+          "text_offset": "0x0579CC",
+          "pointer_offset": "0x000000",
+          "original_bytes": 33,
+          "max_bytes": 33,
+          "max_length": 33,
+          "original": " MISSION TIME             SECONDS",
+          "translated": " TIEMPO DE ETAPA         SEGUNDOS"
+        },
+        "1": {
+          "text_offset": "0x0579EE",
+          "pointer_offset": "0x000000",
+          "original_bytes": 33,
+          "max_bytes": 33,
+          "max_length": 33,
+          "original": "   TOTAL TIME             SECONDS",
+          "translated": " TIEMPO TOTAL            SEGUNDOS"
+        },
+        "2": {
+          "text_offset": "0x057A10",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "MITCH HUNTER:",
+          "translated": "MITCH HUNTER:"
+        },
+        "3": {
+          "text_offset": "0x057A1E",
+          "pointer_offset": "0x000000",
+          "original_bytes": 12,
+          "max_bytes": 12,
+          "max_length": 12,
+          "original": "MAX STEINER:",
+          "translated": "MAX STEINER:"
+        },
+        "4": {
+          "text_offset": "0x057A2B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "MISSION SCORE",
+          "translated": "       PUNTOS"
+        },
+        "5": {
+          "text_offset": "0x057A39",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "  TOTAL SCORE",
+          "translated": " TOTAL PUNTOS"
+        },
+        "6": {
+          "text_offset": "0x057A47",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "        LIVES",
+          "translated": "        VIDAS"
+        },
+        "7": {
+          "text_offset": "0x057A55",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "    CONTINUES",
+          "translated": "    CONTINUAR"
+        }
+      }
+    },
+    "options": {
+      "text_address": "0x058356",
+      "pointer_address": "0x000000",
+      "method": "null_terminated_and_ff",
+      "allocation_strategy": "in_place",
+      "note": "Menu de opciones, dificultad, test A/V y configuracion de botones. Mayoria LEA (d16,PC); la config de botones usa la tabla de punteros absoluta en 0x005860A. Terminadores 0x00 y 0xFF preservados.",
+      "messages": {
+        "0": {
+          "text_offset": "0x058356",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "PASSWORD",
+          "translated": "CLAVE"
+        },
+        "1": {
+          "text_offset": "0x05835F",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "MUSIC ON",
+          "translated": "BSO SÍ"
+        },
+        "2": {
+          "text_offset": "0x058369",
+          "pointer_offset": "0x000000",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "MUSIC OFF",
+          "translated": "BSO NO"
+        },
+        "3": {
+          "text_offset": "0x058374",
+          "pointer_offset": "0x000000",
+          "original_bytes": 23,
+          "max_bytes": 23,
+          "max_length": 23,
+          "original": "DAMAGE OTHER PLAYER OFF",
+          "translated": "SIN DAÑO A JUGADORES"
+        },
+        "4": {
+          "text_offset": "0x05838D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 22,
+          "max_bytes": 22,
+          "max_length": 22,
+          "original": "DAMAGE OTHER PLAYER ON",
+          "translated": "CON DAÑO A JUGADORES"
+        },
+        "5": {
+          "text_offset": "0x0583A5",
+          "pointer_offset": "0x000000",
+          "original_bytes": 8,
+          "max_bytes": 8,
+          "max_length": 8,
+          "original": "SOUND ON",
+          "translated": "E.S. SÍ"
+        },
+        "6": {
+          "text_offset": "0x0583AF",
+          "pointer_offset": "0x000000",
+          "original_bytes": 9,
+          "max_bytes": 9,
+          "max_length": 9,
+          "original": "SOUND OFF",
+          "translated": "E.S. NO"
+        },
+        "7": {
+          "text_offset": "0x0583BA",
+          "pointer_offset": "0x000000",
+          "original_bytes": 17,
+          "max_bytes": 17,
+          "max_length": 17,
+          "original": "DIFFICULTY   WIMP",
+          "translated": "DIFICULTAD  FÁCIL"
+        },
+        "8": {
+          "text_offset": "0x0583CD",
+          "pointer_offset": "0x000000",
+          "original_bytes": 20,
+          "max_bytes": 20,
+          "max_length": 20,
+          "original": "DIFFICULTY   TROOPER",
+          "translated": "DIFICULTAD  TROOPER"
+        },
+        "9": {
+          "text_offset": "0x0583E3",
+          "pointer_offset": "0x000000",
+          "original_bytes": 19,
+          "max_bytes": 19,
+          "max_length": 19,
+          "original": "DIFFICULTY   BRUTAL",
+          "translated": "DIFICULTAD  BRUTAL"
+        },
+        "10": {
+          "text_offset": "0x0583F8",
+          "pointer_offset": "0x000000",
+          "original_bytes": 4,
+          "max_bytes": 4,
+          "max_length": 4,
+          "original": "EXIT",
+          "translated": "SALE"
+        },
+        "11": {
+          "text_offset": "0x0583FD",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "SOUND TEST 01",
+          "translated": "PRUEBA AUD 01"
+        },
+        "12": {
+          "text_offset": "0x05840B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "MUSIC TEST 01",
+          "translated": "PRUEBA MUS 01"
+        },
+        "13": {
+          "text_offset": "0x058419",
+          "pointer_offset": "0x000000",
+          "original_bytes": 31,
+          "max_bytes": 31,
+          "max_length": 31,
+          "original": "  PLAYER 1 BUTTON CONFIGURATION",
+          "translated": "  BOTONES DEL JUGADOR 1"
+        },
+        "14": {
+          "text_offset": "0x058439",
+          "pointer_offset": "0x000000",
+          "original_bytes": 31,
+          "max_bytes": 31,
+          "max_length": 31,
+          "original": "  PLAYER 2 BUTTON CONFIGURATION",
+          "translated": "  BOTONES DEL JUGADOR 2"
+        },
+        "15": {
+          "text_offset": "0x058459",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     A = FIRE",
+          "translated": "     A=FUEGO"
+        },
+        "16": {
+          "text_offset": "0x058467",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     B = JUMP",
+          "translated": "     B=SALTAR"
+        },
+        "17": {
+          "text_offset": "0x058475",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     C = ATTACK",
+          "translated": "     C=ATACAR"
+        },
+        "18": {
+          "text_offset": "0x058486",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     A = FIRE",
+          "translated": "     A=FUEGO"
+        },
+        "19": {
+          "text_offset": "0x058494",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     B = ATTACK",
+          "translated": "     B=ATACAR"
+        },
+        "20": {
+          "text_offset": "0x0584A4",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     C = JUMP",
+          "translated": "     C=SALTO"
+        },
+        "21": {
+          "text_offset": "0x0584B3",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     A = JUMP",
+          "translated": "     A=SALTO"
+        },
+        "22": {
+          "text_offset": "0x0584C1",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     B = ATTACK",
+          "translated": "     B=ATACAR"
+        },
+        "23": {
+          "text_offset": "0x0584D1",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     C = FIRE",
+          "translated": "     C=FUEGO"
+        },
+        "24": {
+          "text_offset": "0x0584E0",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     A = JUMP",
+          "translated": "     A=SALTO"
+        },
+        "25": {
+          "text_offset": "0x0584EE",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     B = FIRE",
+          "translated": "     B=FUEGO"
+        },
+        "26": {
+          "text_offset": "0x0584FC",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     C = ATTACK",
+          "translated": "     C=ATACAR"
+        },
+        "27": {
+          "text_offset": "0x05850D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     A = ATTACK",
+          "translated": "     A=ATACAR"
+        },
+        "28": {
+          "text_offset": "0x05851D",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     B = FIRE",
+          "translated": "     B=FUEGO"
+        },
+        "29": {
+          "text_offset": "0x05852B",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     C = JUMP",
+          "translated": "     C=SALTO"
+        },
+        "30": {
+          "text_offset": "0x05853A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 15,
+          "max_bytes": 15,
+          "max_length": 15,
+          "original": "     A = ATTACK",
+          "translated": "     A=ATACAR"
+        },
+        "31": {
+          "text_offset": "0x05854A",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     B = JUMP",
+          "translated": "     B=SALTO"
+        },
+        "32": {
+          "text_offset": "0x058558",
+          "pointer_offset": "0x000000",
+          "original_bytes": 13,
+          "max_bytes": 13,
+          "max_length": 13,
+          "original": "     C = FIRE",
+          "translated": "     C=FUEGO"
+        }
+      }
+    }
+  }
+}

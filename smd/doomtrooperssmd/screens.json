@@ -1,0 +1,501 @@
+{
+  "schema": 1,
+  "comment": "Texto HORNEADO en los graficos de pantalla de Doom Troopers (USA). Decodificado del tilemap comprimido (PLAN.md seccion 6). 'original' es el texto del juego; 'translated' la version castellana (en este fichero es copia del original; la de screens_translated.json es la entrada de insert_all.py). Los saltos de linea se marcan con la etiqueta <nl>. 'palette' es la linea de paleta (0-3) sobre la que dibuja el texto la pantalla (no todas usan la 0) y las capitulares 16x16 se marcan entre corchetes ([P]OR).",
+  "screens": [
+    {
+      "id": "story_intro",
+      "kind": "story",
+      "screen_index": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "palette": 0,
+      "start_row": 30,
+      "wrap": 38,
+      "line_spacing": 2,
+      "original": "[F]OR THE FIRST TIME, HUMANITY<nl>IS ABOUT TO BE SNUFFED OUT<nl>BY THE MAURADING FORCES OF<nl>THE DARK LEGION.  [A]LGEROTH'S<nl>EVIL FORCES EMERGE FROM THEIR<nl>PORTAL AND ESTABLISH CITADELS<nl>ACROSS THE SOLAR SYSTEM.<nl>[T]HE [M]EGACORPORATIONS, DES-<nl>PERATE TO RETAIN THEIR POWER,<nl>UNLEASH THE [D]OOMTROOPERS TO<nl>CLEANSE THE SOLAR SYSTEM OF<nl>THE DARK LEGION.  [T]HE [D]OOM-<nl>TROOPERS' MISSION--TO ANNI-<nl>HILATE THE DARK LEGION, AND<nl>FORCE [A]LGEROTH BACK THROUGH<nl>HIS PORTAL, TRAPPING HIM IN<nl>THE [D]ARK [S]YMMETRY.",
+      "translated": "[F]OR THE FIRST TIME, HUMANITY<nl>IS ABOUT TO BE SNUFFED OUT<nl>BY THE MAURADING FORCES OF<nl>THE DARK LEGION.  [A]LGEROTH'S<nl>EVIL FORCES EMERGE FROM THEIR<nl>PORTAL AND ESTABLISH CITADELS<nl>ACROSS THE SOLAR SYSTEM.<nl>[T]HE [M]EGACORPORATIONS, DES-<nl>PERATE TO RETAIN THEIR POWER,<nl>UNLEASH THE [D]OOMTROOPERS TO<nl>CLEANSE THE SOLAR SYSTEM OF<nl>THE DARK LEGION.  [T]HE [D]OOM-<nl>TROOPERS' MISSION--TO ANNI-<nl>HILATE THE DARK LEGION, AND<nl>FORCE [A]LGEROTH BACK THROUGH<nl>HIS PORTAL, TRAPPING HIM IN<nl>THE [D]ARK [S]YMMETRY."
+    },
+    {
+      "id": "briefing_demnogonis",
+      "kind": "briefing",
+      "screen_index": [
+        12
+      ],
+      "palette": 3,
+      "start_row": 20,
+      "wrap": 36,
+      "line_spacing": 1,
+      "original": "DEMNOGONIS, THE DARK APOSTLE<nl>OF DISEASE, HAS FOUND A HOME<nl>ON VENUS.  YOU WILL GO IN<nl>AND HAND HIM AN EVICTION<nl>NOTICE...<nl>YOUR INSERTION POINT WILL BE<nl>300 METERS INTO THE DENSE<nl>WESTERN JUNGLE.  FIND YOUR<nl>WAY ALONG DANGEROUS JUNGLE<nl>PATHS TO THE MIGHTY WATER-<nl>FALL OF DEATH.<nl>ONCE ACROSS THE TREACHEROUS<nl>WATERS, WAIT FOR SUNSET SO<nl>THAT YOU MAY USE THE COVER<nl>OF DARKNESS TO FIGHT YOUR<nl>WAY THROUGH THE BATTLE-<nl>SCARRED HILLS SURROUNDING<nl>DEMNOGONIS' THRONE OF BONES.<nl>GOOD LUCK!",
+      "translated": "DEMNOGONIS, THE DARK APOSTLE<nl>OF DISEASE, HAS FOUND A HOME<nl>ON VENUS.  YOU WILL GO IN<nl>AND HAND HIM AN EVICTION<nl>NOTICE...<nl>YOUR INSERTION POINT WILL BE<nl>300 METERS INTO THE DENSE<nl>WESTERN JUNGLE.  FIND YOUR<nl>WAY ALONG DANGEROUS JUNGLE<nl>PATHS TO THE MIGHTY WATER-<nl>FALL OF DEATH.<nl>ONCE ACROSS THE TREACHEROUS<nl>WATERS, WAIT FOR SUNSET SO<nl>THAT YOU MAY USE THE COVER<nl>OF DARKNESS TO FIGHT YOUR<nl>WAY THROUGH THE BATTLE-<nl>SCARRED HILLS SURROUNDING<nl>DEMNOGONIS' THRONE OF BONES.<nl>GOOD LUCK!",
+      "header": {
+        "planet_row": 3,
+        "planet_right_col": 29,
+        "planet": "VENUS",
+        "password_row": -1,
+        "password_col": -1,
+        "password_label": "",
+        "password_code": ""
+      }
+    },
+    {
+      "id": "briefing_semai",
+      "kind": "briefing",
+      "screen_index": [
+        19
+      ],
+      "palette": 3,
+      "start_row": 20,
+      "wrap": 36,
+      "line_spacing": 1,
+      "original": "SEMAI, DARK LORD OF SPITE,<nl>HAS BEEN DISCOURAGING<nl>MISHIMA TERRAFORMING EFFORTS<nl>IN THE SOUTHERN HEMISPHERE.<nl>COMBAT TROOPS SENT INTO THE<nl>REGION BECOME CONFUSED BY<nl>SEMAI'S MIND TRICKS AND DES-<nl>TROY THEMSELVES.<nl>WE BELIVE THAT SEMAI HAS<nl>INSTRUMENTED VARIOUS ILLUS-<nl>IONS TO HIDE HIS SECRET ARMY<nl>INSIDE A HUGE VOLCANO.<nl>YOU WILL BE DROPPED INTO A<nl>HUMID \"GARDEN\" NEAR THE LAVA<nl>POOL AT THE BASE OF THE VOL-<nl>CANO.  FIND AN ENTRANCE TO<nl>THE VOLCANO AND WORK YOUR<nl>WAY UP TO SEMAI'S AERIE.",
+      "translated": "SEMAI, DARK LORD OF SPITE,<nl>HAS BEEN DISCOURAGING<nl>MISHIMA TERRAFORMING EFFORTS<nl>IN THE SOUTHERN HEMISPHERE.<nl>COMBAT TROOPS SENT INTO THE<nl>REGION BECOME CONFUSED BY<nl>SEMAI'S MIND TRICKS AND DES-<nl>TROY THEMSELVES.<nl>WE BELIVE THAT SEMAI HAS<nl>INSTRUMENTED VARIOUS ILLUS-<nl>IONS TO HIDE HIS SECRET ARMY<nl>INSIDE A HUGE VOLCANO.<nl>YOU WILL BE DROPPED INTO A<nl>HUMID \"GARDEN\" NEAR THE LAVA<nl>POOL AT THE BASE OF THE VOL-<nl>CANO.  FIND AN ENTRANCE TO<nl>THE VOLCANO AND WORK YOUR<nl>WAY UP TO SEMAI'S AERIE.",
+      "header": {
+        "planet_row": 3,
+        "planet_right_col": 29,
+        "planet": "MERCURY",
+        "password_row": 12,
+        "password_col": 23,
+        "password_label": "PASSWORD:",
+        "password_code": "IMPERIAL"
+      }
+    },
+    {
+      "id": "briefing_pluto",
+      "kind": "briefing",
+      "screen_index": [
+        26
+      ],
+      "palette": 3,
+      "start_row": 20,
+      "wrap": 36,
+      "line_spacing": 1,
+      "original": "INTELLIGENCE REPORTS SHOW<nl>THAT ALGEROTH IS DIRECTING<nl>THE WAR EFFORT AGAINST MAN-<nl>KIND FROM NERO.  HIS HENCH-<nl>MAN, A RAZIDE, IS GUARDING<nl>A HIDDEN BASE ON PLUTO, OUR<nl>ONLY OBSTACLE IN PURSUING<nl>ALGEROTH.<nl>OUR OPERATIVES HAVE TOLD US<nl>THAT THE MAIN POWER REACTOR<nl>IS LOCATED IN THE VENTIL-<nl>ATION SHAFTS OF THE BASE,<nl>AND IS DESCRIBED AS, \"A<nl>LARGE, METALLIC SPHERE SUS-<nl>PENDED BY TWO HUGE CLAWS.\"<nl>FIND AND DESTROY THE REAC-<nl>TOR AND ESCAPE THE BASE BE-<nl>FORE IT ALL BLOWS SKY HIGH.",
+      "translated": "INTELLIGENCE REPORTS SHOW<nl>THAT ALGEROTH IS DIRECTING<nl>THE WAR EFFORT AGAINST MAN-<nl>KIND FROM NERO.  HIS HENCH-<nl>MAN, A RAZIDE, IS GUARDING<nl>A HIDDEN BASE ON PLUTO, OUR<nl>ONLY OBSTACLE IN PURSUING<nl>ALGEROTH.<nl>OUR OPERATIVES HAVE TOLD US<nl>THAT THE MAIN POWER REACTOR<nl>IS LOCATED IN THE VENTIL-<nl>ATION SHAFTS OF THE BASE,<nl>AND IS DESCRIBED AS, \"A<nl>LARGE, METALLIC SPHERE SUS-<nl>PENDED BY TWO HUGE CLAWS.\"<nl>FIND AND DESTROY THE REAC-<nl>TOR AND ESCAPE THE BASE BE-<nl>FORE IT ALL BLOWS SKY HIGH.",
+      "header": {
+        "planet_row": 3,
+        "planet_right_col": 29,
+        "planet": "PLUTO",
+        "password_row": 12,
+        "password_col": 23,
+        "password_label": "PASSWORD:",
+        "password_code": "DOOMLORD"
+      }
+    },
+    {
+      "id": "briefing_nero",
+      "kind": "briefing",
+      "screen_index": [
+        33
+      ],
+      "palette": 3,
+      "start_row": 20,
+      "wrap": 36,
+      "line_spacing": 1,
+      "original": "WITH THE DARK LEGION BASE ON<nl>PLUTO DESTROYED, YOUR SHIP<nl>ARRIVES UNMOLESTED ABOVE<nl>NERO, SINISTER HOME PLANET<nl>OF THE DARK LEGION.<nl>YOU WILL BE INSERTED INTO<nl>THE \"CITY OF TORMENTED<nl>SOULS.\"  THE REMNANTS OF AN<nl>IMPERIAL SETTLEMENT ARE LIT-<nl>TERED WITH THE TORTURED<nl>SOULS OF THE SETTLERS--<nl>THEIR FINAL DEATH CRIES FRO-<nl>ZEN FOREVER BY DARK SYMMETRY<nl>MAGIC.<nl>FIGHT THROUGH THE MINIONS<nl>AND SEEK OUT THE CITADEL<nl>HOME OF ALGEROTH, LORD OF<nl>WAR.<nl>ALGEROTH MUST BE DEFEATED,<nl>OR ELSE OUR WAR AGAINST THE<nl>DARK LEGION IS ULTIMATELY<nl>DOOMED TO FAIL!",
+      "translated": "WITH THE DARK LEGION BASE ON<nl>PLUTO DESTROYED, YOUR SHIP<nl>ARRIVES UNMOLESTED ABOVE<nl>NERO, SINISTER HOME PLANET<nl>OF THE DARK LEGION.<nl>YOU WILL BE INSERTED INTO<nl>THE \"CITY OF TORMENTED<nl>SOULS.\"  THE REMNANTS OF AN<nl>IMPERIAL SETTLEMENT ARE LIT-<nl>TERED WITH THE TORTURED<nl>SOULS OF THE SETTLERS--<nl>THEIR FINAL DEATH CRIES FRO-<nl>ZEN FOREVER BY DARK SYMMETRY<nl>MAGIC.<nl>FIGHT THROUGH THE MINIONS<nl>AND SEEK OUT THE CITADEL<nl>HOME OF ALGEROTH, LORD OF<nl>WAR.<nl>ALGEROTH MUST BE DEFEATED,<nl>OR ELSE OUR WAR AGAINST THE<nl>DARK LEGION IS ULTIMATELY<nl>DOOMED TO FAIL!",
+      "header": {
+        "planet_row": 3,
+        "planet_right_col": 29,
+        "planet": "NERO",
+        "password_row": 12,
+        "password_col": 23,
+        "password_label": "PASSWORD:",
+        "password_code": "CYBERTOX"
+      }
+    },
+    {
+      "id": "character_select",
+      "kind": "charselect",
+      "screen_index": [
+        4,
+        5
+      ],
+      "palette": 3,
+      "names": {
+        "4": "MITCH HUNTER",
+        "5": "MAX STEINER"
+      },
+      "original": "         ← → TO CHOOSE HERO<nl>        PRESS START TO CONTINUE",
+      "translated": "         ← → TO CHOOSE HERO<nl>        PRESS START TO CONTINUE"
+    },
+    {
+      "id": "license",
+      "kind": "license",
+      "screen_index": [
+        47
+      ],
+      "palette": 0,
+      "start_row": 6,
+      "wrap": 40,
+      "line_spacing": 1,
+      "original": "       TM&© 1995 TARGET GAMES AB.<nl>          ALL RIGHTS RESERVED.<nl><nl>           MUTANT CHRONICLES<nl>    AND ALL CHARACTER NAMES AND THE<nl>     DISTINCTIVE LIKENESS(ES) THEREOF<nl>           ARE TRADEMARKS OF<nl>            TARGET GAMES AB.<nl><nl>      © PLAYMATES INTERACTIVE<nl>          ENTERTAINMENT, LTD.<nl><nl>         PLAYMATES INTERACTIVE<nl>          ENTERTAINMENT, INC.<nl>            AUTHORIZED USER.<nl><nl>   LICENSED BY SEGA ENTERPRISES, LTD.",
+      "translated": "       TM&© 1995 TARGET GAMES AB.<nl>          ALL RIGHTS RESERVED.<nl><nl>           MUTANT CHRONICLES<nl>    AND ALL CHARACTER NAMES AND THE<nl>     DISTINCTIVE LIKENESS(ES) THEREOF<nl>           ARE TRADEMARKS OF<nl>            TARGET GAMES AB.<nl><nl>      © PLAYMATES INTERACTIVE<nl>          ENTERTAINMENT, LTD.<nl><nl>         PLAYMATES INTERACTIVE<nl>          ENTERTAINMENT, INC.<nl>            AUTHORIZED USER.<nl><nl>   LICENSED BY SEGA ENTERPRISES, LTD."
+    },
+    {
+      "id": "credits",
+      "kind": "credits",
+      "screen_index": [
+        41
+      ],
+      "palette": 0,
+      "cols": 40,
+      "rows": 268,
+      "lines": [
+        {
+          "row": 22,
+          "col": 13,
+          "original": "[D]EVELOPED  [B]Y:"
+        },
+        {
+          "row": 26,
+          "col": 7,
+          "original": "[A]DRENALIN  [E]NTERTAINMENT"
+        },
+        {
+          "row": 32,
+          "col": 11,
+          "original": "EXECUTIVE PRODUCER"
+        },
+        {
+          "row": 34,
+          "col": 13,
+          "original": "GEORGE DEGOLIAN"
+        },
+        {
+          "row": 41,
+          "col": 15,
+          "original": "PRODUCERS"
+        },
+        {
+          "row": 43,
+          "col": 13,
+          "original": "CHRIS LONGPRE"
+        },
+        {
+          "row": 44,
+          "col": 14,
+          "original": "MICHAEL AHN"
+        },
+        {
+          "row": 51,
+          "col": 9,
+          "original": "DIRECTOR OF TECHNOLOGY"
+        },
+        {
+          "row": 53,
+          "col": 13,
+          "original": "MICHAEL STEELE"
+        },
+        {
+          "row": 60,
+          "col": 12,
+          "original": "LEAD PROGRAMMER"
+        },
+        {
+          "row": 62,
+          "col": 13,
+          "original": "CHRIS SIDHALL"
+        },
+        {
+          "row": 69,
+          "col": 14,
+          "original": "PROGRAMMER"
+        },
+        {
+          "row": 71,
+          "col": 15,
+          "original": "RAY EWAN"
+        },
+        {
+          "row": 78,
+          "col": 13,
+          "original": "LEAD ARTIST"
+        },
+        {
+          "row": 80,
+          "col": 12,
+          "original": "IAN  MCINTOSH"
+        },
+        {
+          "row": 87,
+          "col": 15,
+          "original": "ARTISTS"
+        },
+        {
+          "row": 89,
+          "col": 13,
+          "original": "ERIK ALWILL"
+        },
+        {
+          "row": 90,
+          "col": 11,
+          "original": "CHARLES AMSELLEM"
+        },
+        {
+          "row": 91,
+          "col": 12,
+          "original": "RODGER FERRIS"
+        },
+        {
+          "row": 92,
+          "col": 13,
+          "original": "MALCOLM HEE"
+        },
+        {
+          "row": 93,
+          "col": 11,
+          "original": "WILLIAM LONGWORTH"
+        },
+        {
+          "row": 94,
+          "col": 13,
+          "original": "TATE MOSESIAN"
+        },
+        {
+          "row": 95,
+          "col": 11,
+          "original": "BERNIE PETTERSON"
+        },
+        {
+          "row": 102,
+          "col": 10,
+          "original": "ADDITIONAL ARTWORK"
+        },
+        {
+          "row": 104,
+          "col": 15,
+          "original": "LIN SHEN"
+        },
+        {
+          "row": 105,
+          "col": 14,
+          "original": "ERIC SCHARF"
+        },
+        {
+          "row": 106,
+          "col": 13,
+          "original": "LARRY FLORES"
+        },
+        {
+          "row": 112,
+          "col": 6,
+          "original": "MUSIC AND SOUND DECOMPOSITION"
+        },
+        {
+          "row": 114,
+          "col": 13,
+          "original": "FLETCHER BEASLEY"
+        },
+        {
+          "row": 121,
+          "col": 16,
+          "original": "TESTING"
+        },
+        {
+          "row": 123,
+          "col": 11,
+          "original": "RICHARD GUTIERREZ"
+        },
+        {
+          "row": 124,
+          "col": 14,
+          "original": "JOSE SOLTERO"
+        },
+        {
+          "row": 130,
+          "col": 12,
+          "original": "TECHNICAL SUPPORT"
+        },
+        {
+          "row": 132,
+          "col": 10,
+          "original": "JOHN \"PHANTOM\" MCLEOD"
+        },
+        {
+          "row": 133,
+          "col": 9,
+          "original": "TIM \"STARDUSTER\" WATSON"
+        },
+        {
+          "row": 134,
+          "col": 13,
+          "original": "ANNETTE EAKMAN"
+        },
+        {
+          "row": 145,
+          "col": 14,
+          "original": "[P]UBLISHED  [B]Y:"
+        },
+        {
+          "row": 149,
+          "col": 2,
+          "original": "[P]LAYMATES[I]NTERACTIVE [E]NTERTAINMENT"
+        },
+        {
+          "row": 157,
+          "col": 11,
+          "original": "EXCECUTIVE PRODUCER"
+        },
+        {
+          "row": 159,
+          "col": 13,
+          "original": "DAVID A.LUEHMANN"
+        },
+        {
+          "row": 166,
+          "col": 17,
+          "original": "PRODUCER"
+        },
+        {
+          "row": 168,
+          "col": 13,
+          "original": "DAVID L.HOFFMAN"
+        },
+        {
+          "row": 175,
+          "col": 13,
+          "original": "PROJECT MANAGER"
+        },
+        {
+          "row": 177,
+          "col": 13,
+          "original": "SCOTT HERRINGTON"
+        },
+        {
+          "row": 184,
+          "col": 13,
+          "original": "LEAD TESTING BY"
+        },
+        {
+          "row": 186,
+          "col": 6,
+          "original": "JAMES \"NIGHT TRAIN\" MARTINEZ"
+        },
+        {
+          "row": 193,
+          "col": 15,
+          "original": "PIE Q&A TEAM"
+        },
+        {
+          "row": 195,
+          "col": 11,
+          "original": "ANDREW \"QYV\" BROWN"
+        },
+        {
+          "row": 196,
+          "col": 8,
+          "original": "JOSE \"THE FIXER\" ZATARAIN"
+        },
+        {
+          "row": 197,
+          "col": 5,
+          "original": "MANUEL \"HELLO OFFICER\" QUINONES"
+        },
+        {
+          "row": 198,
+          "col": 9,
+          "original": "LEE \"SKULLCRUSHER\" JONES"
+        },
+        {
+          "row": 199,
+          "col": 6,
+          "original": "CARLOS \"THE JACKAL\" RODRIGUEZ"
+        },
+        {
+          "row": 208,
+          "col": 9,
+          "original": "ADRENALIN AND PLAYMATES"
+        },
+        {
+          "row": 209,
+          "col": 15,
+          "original": "WISH TO THANK:"
+        },
+        {
+          "row": 212,
+          "col": 14,
+          "original": "TARGET GAMES AB"
+        },
+        {
+          "row": 213,
+          "col": 14,
+          "original": "FREDRIK MALMBERG"
+        },
+        {
+          "row": 214,
+          "col": 14,
+          "original": "NILS  GULLIKSSON"
+        },
+        {
+          "row": 215,
+          "col": 15,
+          "original": "JAY SMITH III"
+        },
+        {
+          "row": 216,
+          "col": 15,
+          "original": "PLAYMATES TOYS"
+        },
+        {
+          "row": 217,
+          "col": 14,
+          "original": "MILES MOGULESCU"
+        },
+        {
+          "row": 218,
+          "col": 15,
+          "original": "RICHARD SALLIS"
+        },
+        {
+          "row": 219,
+          "col": 15,
+          "original": "JOHN SINCLAIR"
+        },
+        {
+          "row": 220,
+          "col": 17,
+          "original": "KATHY SISON"
+        },
+        {
+          "row": 221,
+          "col": 17,
+          "original": "KELLY FREY"
+        },
+        {
+          "row": 222,
+          "col": 16,
+          "original": "THOMAS CHAN"
+        },
+        {
+          "row": 223,
+          "col": 16,
+          "original": "CHRIS SOARES"
+        },
+        {
+          "row": 224,
+          "col": 16,
+          "original": "ERIC IWASAKI"
+        },
+        {
+          "row": 225,
+          "col": 15,
+          "original": "WANDA  HARDIN"
+        },
+        {
+          "row": 253,
+          "col": 14,
+          "original": "[T][H][E]  [E][N][D]"
+        },
+        {
+          "row": 257,
+          "col": 28,
+          "original": "...FOR NOW"
+        }
+      ]
+    }
+  ]
+}
